@@ -1,0 +1,35 @@
+DELIVERABILITY PREDICTION MODEL — EVALUATION METRICS
+=======================================================
+
+Accuracy  : 0.9580
+Precision : 0.9563
+Recall    : 0.9580
+F1 Score  : 0.9536
+ROC-AUC   : 0.8734
+
+Confusion Matrix:
+[[909   5]
+ [ 37  49]]
+
+Classification Report:
+                 precision    recall  f1-score   support
+
+Not Deliverable       0.96      0.99      0.98       914
+    Deliverable       0.91      0.57      0.70        86
+
+       accuracy                           0.96      1000
+      macro avg       0.93      0.78      0.84      1000
+   weighted avg       0.96      0.96      0.95      1000
+
+Feature Importances:
+  log_distance              : 0.1958
+  stock_dist_ratio          : 0.1654
+  distance_km               : 0.1617
+  stock_availability        : 0.1397
+  distance_bin_enc          : 0.0767
+  user_pincode_enc          : 0.0651
+  category_enc              : 0.0574
+  has_stock                 : 0.0499
+  warehouse_location_enc    : 0.0434
+  warehouse_tier            : 0.0272
+  is_tier1                  : 0.0175

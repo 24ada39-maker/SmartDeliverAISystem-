@@ -1,0 +1,1007 @@
+product_id,product_name,category,brand,price,rating,warehouse_location,deliverable_status
+1,Samsung Webcam Ultra,Electronics,Samsung,33869.01,4.3,Chandigarh,Yes
+2,Durian 3-Seater Sofa — Black,Furniture,Durian,10244.18,3.1,Lucknow,Yes
+3,Urban Ladder Modular Kitchen Cabinet — Blue,Furniture,Urban Ladder,21397.77,4.0,Indore,Yes
+4,Haldiram's Ghee 250g Jar,Grocery,Haldiram's,858.61,3.0,Indore,No
+5,Apple USB-C Hub Max,Electronics,Apple,54166.42,3.4,Chennai,Yes
+6,iRobot Robot Vacuum SE,Home Appliances,iRobot,5069.97,3.2,Chandigarh,No
+7,Urban Ladder Queen Size Bed — Black,Furniture,Urban Ladder,60190.17,4.4,Delhi,Yes
+8,Boat Webcam Elite,Electronics,Boat,95533.82,3.4,Pune,No
+9,Parle Peanut Butter 12g,Grocery,Parle,2811.24,4.1,Lucknow,Yes
+10,Wipro Furniture Shoe Rack — White,Furniture,Wipro Furniture,42677.9,3.2,Coimbatore,Yes
+11,Levi's Polo T-Shirt — Grey,Fashion,Levi's,706.67,3.3,Chennai,Yes
+12,Nestle Instant Noodles Pack of 10,Grocery,Nestle,1977.72,3.5,Coimbatore,No
+13,Dabur Green Tea 10g Pack,Grocery,Dabur,2243.15,3.8,Kochi,No
+14,Durian Recliner Chair — White,Furniture,Durian,89763.67,2.8,Jaipur,Yes
+15,Apple Tablet Mini,Electronics,Apple,24416.31,4.2,Lucknow,Yes
+16,Crompton Dishwasher Elite,Home Appliances,Crompton,29477.0,4.9,Nagpur,Yes
+17,Nothing Wireless Charger Z,Electronics,Nothing,40389.37,4.1,Delhi,No
+18,Bajaj Coffee Maker Pro,Home Appliances,Bajaj,52495.82,4.7,Chennai,Yes
+19,Godrej Coffee Table — Grey,Furniture,Godrej,58226.56,4.0,Bengaluru,No
+20,Britannia Olive Oil 1ml,Grocery,Britannia,1810.27,3.7,Delhi,No
+21,Allen Solly Women's Kurta Set — White,Fashion,Allen Solly,11449.72,4.9,Delhi,No
+22,Realme Tablet Lite,Electronics,Realme,99131.75,4.9,Bengaluru,No
+23,Zuari Dressing Table — White,Furniture,Zuari,83743.39,4.4,Kochi,Yes
+24,W Casual Hoodie — Blue,Fashion,W,11724.1,3.6,Hyderabad,Yes
+25,LG Smartphone Turbo,Electronics,LG,83310.27,4.0,Mumbai,Yes
+26,Xiaomi Bluetooth Speaker Pro,Electronics,Xiaomi,129014.49,2.7,Hyderabad,No
+27,Havells Table Fan Lite,Home Appliances,Havells,40004.71,4.7,Lucknow,No
+28,Amul Ghee 10g Jar,Grocery,Amul,314.58,4.1,Pune,No
+29,Morphy Richards Mixer Grinder Mini,Home Appliances,Morphy Richards,36216.29,4.1,Mumbai,No
+30,H&M Polo T-Shirt — White,Fashion,H&M,2714.65,3.6,Kolkata,Yes
+31,Nike Polo T-Shirt — Grey,Fashion,Nike,12024.47,3.6,Nagpur,Yes
+32,Nothing Wireless Charger Air,Electronics,Nothing,2705.3,2.7,Indore,Yes
+33,Saffola Pasta 750g Pack,Grocery,Saffola,668.55,3.5,Mumbai,Yes
+34,Dyson Exhaust Fan Plus,Home Appliances,Dyson,51016.28,4.5,Chennai,No
+35,Featherlite L-Shaped Sofa — White,Furniture,Featherlite,18710.01,3.0,Mumbai,Yes
+36,Levi's Women's Kurta Set — Red,Fashion,Levi's,6354.21,4.8,Ahmedabad,Yes
+37,Realme Bluetooth Speaker Air,Electronics,Realme,28279.83,4.0,Chandigarh,Yes
+38,Philips Hair Dryer Ultra,Home Appliances,Philips,32176.41,2.6,Delhi,No
+39,Zuari King Size Mattress — Silver,Furniture,Zuari,84253.15,3.0,Kochi,No
+40,Dabur Almond Milk 5ml,Grocery,Dabur,2025.89,3.2,Pune,Yes
+41,JBL VR Headset Turbo,Electronics,JBL,149415.42,2.7,Hyderabad,No
+42,Patanjali Refined Sunflower Oil 10L,Grocery,Patanjali,1130.28,2.9,Nagpur,No
+43,Featherlite King Size Mattress — Black,Furniture,Featherlite,60770.96,3.9,Coimbatore,Yes
+44,Dabur Toor Dal 2kg,Grocery,Dabur,2235.52,2.9,Chennai,Yes
+45,Allen Solly Leather Belt — Red,Fashion,Allen Solly,6503.35,4.8,Nagpur,Yes
+46,Nothing Action Camera Air,Electronics,Nothing,41862.69,2.5,Indore,Yes
+47,Zara Woolen Sweater — Red,Fashion,Zara,9260.98,3.9,Delhi,Yes
+48,Britannia Whole Wheat Atta 250kg,Grocery,Britannia,1761.56,2.9,Bengaluru,Yes
+49,Biba Women's Kurta Set — Silver,Fashion,Biba,2966.97,3.1,Delhi,No
+50,Durian Bar Stool Set — Green,Furniture,Durian,15599.69,4.8,Nagpur,Yes
+51,Saffola Basmati Rice 5kg,Grocery,Saffola,2218.18,3.3,Coimbatore,No
+52,Dabur Honey 12g Jar,Grocery,Dabur,355.4,4.7,Nagpur,No
+53,MTR Masala Combo Pack 250g,Grocery,MTR,939.59,4.5,Hyderabad,Yes
+54,Nothing Power Bank SE,Electronics,Nothing,49574.16,4.7,Indore,No
+55,FabIndia Crossbody Bag — Blue,Fashion,FabIndia,8928.88,4.6,Pune,Yes
+56,Sony 4K LED TV Turbo,Electronics,Sony,144397.88,3.2,Delhi,No
+57,Van Heusen Women's Sneakers — Blue,Fashion,Van Heusen,7997.85,3.8,Kolkata,Yes
+58,Levi's Linen Shorts — Black,Fashion,Levi's,6901.99,4.5,Chandigarh,Yes
+59,W Denim Jacket — Green,Fashion,W,11992.79,4.1,Chandigarh,Yes
+60,Adidas Aviator Sunglasses — Green,Fashion,Adidas,5485.59,3.5,Chennai,Yes
+61,Saffola Almond Milk 6ml,Grocery,Saffola,2252.47,2.9,Lucknow,No
+62,iRobot Air Purifier Plus,Home Appliances,iRobot,16349.72,3.6,Lucknow,No
+63,Morphy Richards Coffee Maker Mini,Home Appliances,Morphy Richards,12381.62,3.7,Coimbatore,Yes
+64,Sony Soundbar Mini,Electronics,Sony,95123.66,3.3,Nagpur,Yes
+65,Allen Solly Printed Saree — White,Fashion,Allen Solly,609.2,3.1,Jaipur,Yes
+66,Crompton Hair Dryer Ultra,Home Appliances,Crompton,39733.35,3.5,Kolkata,Yes
+67,Parle Basmati Rice 2kg,Grocery,Parle,2342.24,3.0,Indore,No
+68,Realme DSLR Camera Air,Electronics,Realme,18642.11,2.8,Jaipur,No
+69,Eureka Forbes Sandwich Maker SE,Home Appliances,Eureka Forbes,45815.85,3.9,Coimbatore,Yes
+70,Morphy Richards Hand Blender Z,Home Appliances,Morphy Richards,14199.39,4.1,Indore,No
+71,Dabur Masala Combo Pack 2g,Grocery,Dabur,2149.95,3.1,Pune,No
+72,Godrej Bookshelf Lite-Tier,Furniture,Godrej,22350.01,4.2,Kochi,Yes
+73,Boat Action Camera Neo,Electronics,Boat,81619.37,3.5,Hyderabad,No
+74,Eureka Forbes Air Purifier Air,Home Appliances,Eureka Forbes,48530.59,3.9,Jaipur,Yes
+75,Peter England Ethnic Lehenga Set — Grey,Fashion,Peter England,11622.85,4.6,Ahmedabad,Yes
+76,Havells Hand Blender SE,Home Appliances,Havells,27120.8,3.5,Chandigarh,No
+77,Amul Green Tea 400g Pack,Grocery,Amul,1618.14,4.8,Lucknow,Yes
+78,Nothing Action Camera Lite,Electronics,Nothing,130093.28,3.0,Chennai,No
+79,Allen Solly Woolen Sweater — Silver,Fashion,Allen Solly,4585.26,4.7,Chennai,No
+80,H&M Track Pants — Black,Fashion,H&M,9811.61,2.6,Pune,Yes
+81,Nothing Wireless Earbuds Z,Electronics,Nothing,5137.98,3.1,Nagpur,Yes
+82,Nilkamal Shoe Rack — White,Furniture,Nilkamal,43672.37,2.8,Hyderabad,No
+83,Biba Formal Trousers — Red,Fashion,Biba,8011.04,4.4,Delhi,Yes
+84,H&M Formal Blazer — Black,Fashion,H&M,12095.87,3.9,Coimbatore,No
+85,Pigeon Ceiling Fan Max,Home Appliances,Pigeon,32890.7,4.6,Hyderabad,Yes
+86,FabIndia Silk Scarf — Grey,Fashion,FabIndia,1836.4,5.0,Indore,Yes
+87,Adidas Linen Shorts — Green,Fashion,Adidas,5005.25,3.8,Pune,Yes
+88,Morphy Richards Robot Vacuum SE,Home Appliances,Morphy Richards,52873.69,4.1,Nagpur,No
+89,Saffola Honey 12g Jar,Grocery,Saffola,1581.46,4.1,Lucknow,No
+90,Crompton Hair Dryer Plus,Home Appliances,Crompton,18267.91,3.1,Coimbatore,Yes
+91,Nike Polo T-Shirt — Grey,Fashion,Nike,6200.8,4.0,Kolkata,No
+92,JBL Wireless Mouse Lite,Electronics,JBL,73387.71,3.4,Chennai,No
+93,Puma Leather Belt — Red,Fashion,Puma,427.92,4.9,Delhi,Yes
+94,Morphy Richards Table Fan Z,Home Appliances,Morphy Richards,13824.56,3.7,Kochi,No
+95,Dyson Water Purifier Plus,Home Appliances,Dyson,12809.52,4.2,Chennai,No
+96,iRobot Sandwich Maker Neo,Home Appliances,iRobot,23861.31,4.4,Pune,No
+97,Prestige Air Fryer Plus,Home Appliances,Prestige,13294.16,4.3,Pune,Yes
+98,Wipro Furniture TV Unit Ultra,Furniture,Wipro Furniture,21040.85,3.7,Kochi,No
+99,Xiaomi Portable Monitor Ultra,Electronics,Xiaomi,54450.72,3.3,Kochi,Yes
+100,Levi's Women's Kurta Set — Red,Fashion,Levi's,4009.14,4.9,Chandigarh,No
+101,Samsung Dash Cam Plus,Electronics,Samsung,70673.84,3.6,Bengaluru,Yes
+102,Nike Cotton Chinos — Grey,Fashion,Nike,1128.86,3.7,Lucknow,Yes
+103,Fortune Protein Bar Box of 200,Grocery,Fortune,287.48,3.1,Ahmedabad,No
+104,Zuari Bar Stool Set — White,Furniture,Zuari,70260.03,3.5,Coimbatore,No
+105,Puma Linen Shorts — Silver,Fashion,Puma,7520.59,2.7,Kochi,Yes
+106,Parle Mixed Dry Fruits 200g,Grocery,Parle,1992.51,2.9,Bengaluru,Yes
+107,Tata Ghee 750g Jar,Grocery,Tata,2078.3,3.7,Mumbai,Yes
+108,Van Heusen Aviator Sunglasses — Green,Fashion,Van Heusen,11216.01,2.7,Hyderabad,No
+109,Featherlite Dining Table Set — Blue,Furniture,Featherlite,12099.31,3.1,Bengaluru,No
+110,Aashirvaad Whole Wheat Atta 5kg,Grocery,Aashirvaad,2384.35,4.0,Nagpur,No
+111,Philips Coffee Maker X,Home Appliances,Philips,17280.74,3.5,Chennai,No
+112,Philips Dishwasher Pro,Home Appliances,Philips,49005.72,4.3,Lucknow,No
+113,Apple DSLR Camera Mini,Electronics,Apple,125474.81,3.9,Mumbai,No
+114,IKEA TV Unit Elite,Furniture,IKEA,47667.82,3.6,Chennai,Yes
+115,Durian L-Shaped Sofa — Black,Furniture,Durian,43359.91,3.5,Pune,Yes
+116,Patanjali Ghee 12g Jar,Grocery,Patanjali,1503.57,4.2,Kolkata,Yes
+117,Philips Toaster Oven Plus,Home Appliances,Philips,18320.44,4.9,Kolkata,Yes
+118,HomeTown Dressing Table — Black,Furniture,HomeTown,18506.26,3.4,Indore,No
+119,Dyson Ceiling Fan Plus,Home Appliances,Dyson,30566.7,4.8,Jaipur,No
+120,Samsung VR Headset Z,Electronics,Samsung,36273.97,2.9,Ahmedabad,Yes
+121,Durian Queen Size Bed — White,Furniture,Durian,89317.63,4.8,Jaipur,Yes
+122,Amul Dark Chocolate 100g Bar,Grocery,Amul,2125.84,3.5,Jaipur,No
+123,Amul Biscuit Variety Pack 5g,Grocery,Amul,1171.95,4.8,Ahmedabad,Yes
+124,Sony Action Camera Neo,Electronics,Sony,140169.13,3.8,Nagpur,Yes
+125,Van Heusen Aviator Sunglasses — Grey,Fashion,Van Heusen,7753.11,5.0,Jaipur,Yes
+126,iRobot Geyser Neo,Home Appliances,iRobot,18817.25,4.4,Kolkata,No
+127,Allen Solly Polo T-Shirt — Red,Fashion,Allen Solly,5162.73,4.6,Kolkata,Yes
+128,Van Heusen Track Pants — Green,Fashion,Van Heusen,11899.56,3.5,Chandigarh,Yes
+129,Dyson Induction Cooktop Prime,Home Appliances,Dyson,53121.16,3.3,Delhi,No
+130,Realme E-Reader Pro,Electronics,Realme,108504.35,3.5,Chandigarh,Yes
+131,JBL Webcam Neo,Electronics,JBL,93676.28,3.5,Delhi,No
+132,Durian Bean Bag XXL — Green,Furniture,Durian,65246.13,4.4,Nagpur,Yes
+133,Godrej Shoe Rack — Green,Furniture,Godrej,62226.16,3.2,Hyderabad,Yes
+134,Philips Robot Vacuum Elite,Home Appliances,Philips,9815.97,3.2,Mumbai,Yes
+135,Levi's Aviator Sunglasses — Silver,Fashion,Levi's,5059.48,2.9,Ahmedabad,No
+136,Featherlite TV Unit Lite,Furniture,Featherlite,17405.1,4.0,Kolkata,Yes
+137,Eureka Forbes Induction Cooktop Ultra,Home Appliances,Eureka Forbes,25793.33,3.1,Chennai,Yes
+138,Prestige Table Fan Lite,Home Appliances,Prestige,4802.31,4.9,Lucknow,No
+139,Pigeon Hand Blender Elite,Home Appliances,Pigeon,46614.47,3.0,Kolkata,No
+140,Xiaomi USB-C Hub Turbo,Electronics,Xiaomi,54163.39,3.2,Kochi,No
+141,Nothing USB-C Hub Plus,Electronics,Nothing,1709.65,4.7,Indore,Yes
+142,Wipro Furniture L-Shaped Sofa — Grey,Furniture,Wipro Furniture,81564.67,3.2,Indore,Yes
+143,Pepperfry Shoe Rack — Green,Furniture,Pepperfry,18730.62,3.1,Indore,Yes
+144,Nothing Wireless Earbuds Plus,Electronics,Nothing,118396.27,2.6,Pune,Yes
+145,Sony Wireless Mouse X,Electronics,Sony,62616.71,3.0,Indore,No
+146,Sleepwell Wardrobe Air-Door,Furniture,Sleepwell,16478.91,4.8,Jaipur,No
+147,H&M Woolen Sweater — Black,Fashion,H&M,2086.61,4.9,Nagpur,No
+148,Pepperfry Queen Size Bed — Grey,Furniture,Pepperfry,36721.56,3.2,Delhi,No
+149,FabIndia Leather Belt — Red,Fashion,FabIndia,5138.02,4.1,Pune,Yes
+150,Amul Basmati Rice 400kg,Grocery,Amul,2655.87,3.9,Coimbatore,Yes
+151,Nothing E-Reader X,Electronics,Nothing,45676.43,3.5,Bengaluru,Yes
+152,Sony Smart Display Max,Electronics,Sony,15029.2,4.7,Bengaluru,No
+153,Kent Table Fan SE,Home Appliances,Kent,32632.85,4.3,Coimbatore,No
+154,JBL VR Headset SE,Electronics,JBL,140887.43,3.2,Kochi,No
+155,Amul Masala Combo Pack 10g,Grocery,Amul,2570.55,2.7,Chandigarh,No
+156,Featherlite Recliner Chair — Black,Furniture,Featherlite,37035.29,3.0,Delhi,No
+157,Nothing Power Bank Mini,Electronics,Nothing,96103.19,4.9,Mumbai,No
+158,Fortune Protein Bar Box of 10,Grocery,Fortune,238.36,4.4,Hyderabad,Yes
+159,Patanjali Green Tea 400g Pack,Grocery,Patanjali,43.4,4.6,Bengaluru,Yes
+160,Wakefit TV Unit Max,Furniture,Wakefit,60172.07,2.6,Mumbai,No
+161,Nestle Instant Noodles Pack of 1,Grocery,Nestle,551.47,2.6,Kochi,No
+162,Godrej Queen Size Bed — Blue,Furniture,Godrej,41447.22,3.4,Lucknow,Yes
+163,iRobot Steam Iron Turbo,Home Appliances,iRobot,3149.38,4.5,Nagpur,No
+164,Butterfly Air Purifier Pro,Home Appliances,Butterfly,54922.4,4.6,Kolkata,Yes
+165,Pigeon Coffee Maker Max,Home Appliances,Pigeon,49539.26,3.3,Bengaluru,Yes
+166,Dabur Muesli 6g,Grocery,Dabur,1770.02,4.3,Kolkata,No
+167,iRobot Dishwasher SE,Home Appliances,iRobot,6174.47,4.3,Nagpur,Yes
+168,Morphy Richards Steam Iron SE,Home Appliances,Morphy Richards,19169.09,3.6,Kolkata,Yes
+169,W Women's Sneakers — Green,Fashion,W,3536.1,4.9,Chandigarh,No
+170,Apple Bluetooth Speaker Max,Electronics,Apple,65064.54,4.4,Pune,Yes
+171,IKEA Garden Swing — Red,Furniture,IKEA,51427.14,4.2,Kolkata,No
+172,Pigeon Mixer Grinder Plus,Home Appliances,Pigeon,33341.23,3.4,Lucknow,Yes
+173,Parle Pasta 10g Pack,Grocery,Parle,2546.32,3.4,Ahmedabad,No
+174,Sony Dash Cam Ultra,Electronics,Sony,121178.59,4.6,Indore,Yes
+175,Featherlite Wardrobe Pro-Door,Furniture,Featherlite,17875.61,4.3,Chennai,No
+176,Levi's Formal Trousers — Grey,Fashion,Levi's,2118.29,4.1,Delhi,Yes
+177,Apple Soundbar Ultra,Electronics,Apple,56740.06,3.6,Bengaluru,No
+178,Van Heusen Women's Sneakers — Grey,Fashion,Van Heusen,12254.87,4.0,Coimbatore,Yes
+179,Fortune Muesli 1g,Grocery,Fortune,2032.64,3.2,Chandigarh,No
+180,Eureka Forbes Coffee Maker SE,Home Appliances,Eureka Forbes,15604.64,4.4,Delhi,No
+181,Philips Air Fryer Mini,Home Appliances,Philips,37572.96,3.7,Chandigarh,No
+182,Xiaomi USB-C Hub Turbo,Electronics,Xiaomi,8688.9,3.0,Hyderabad,Yes
+183,Peter England Women's Sneakers — Black,Fashion,Peter England,397.17,4.4,Bengaluru,Yes
+184,iRobot Steam Iron Prime,Home Appliances,iRobot,31081.82,4.2,Pune,Yes
+185,Pigeon Mixer Grinder SE,Home Appliances,Pigeon,1814.79,4.8,Nagpur,No
+186,Durian Garden Swing — Blue,Furniture,Durian,64434.91,3.5,Delhi,No
+187,LG 4K LED TV Z,Electronics,LG,142167.34,3.7,Kochi,No
+188,Boat Smart Watch Ultra,Electronics,Boat,65632.64,3.5,Delhi,No
+189,Van Heusen Women's Sneakers — White,Fashion,Van Heusen,4528.97,2.9,Ahmedabad,Yes
+190,Sleepwell Dining Table Set — Grey,Furniture,Sleepwell,32744.02,4.3,Nagpur,Yes
+191,Aashirvaad Green Tea 200g Pack,Grocery,Aashirvaad,619.71,4.0,Indore,Yes
+192,Parle Pasta 750g Pack,Grocery,Parle,2271.18,4.4,Jaipur,No
+193,Zara Woolen Sweater — Black,Fashion,Zara,6254.3,4.1,Indore,No
+194,IKEA Recliner Chair — Red,Furniture,IKEA,8527.78,3.7,Mumbai,Yes
+195,Peter England Denim Jacket — Green,Fashion,Peter England,11274.98,4.6,Lucknow,No
+196,Eureka Forbes Table Fan Z,Home Appliances,Eureka Forbes,40848.52,2.6,Coimbatore,Yes
+197,Puma Track Pants — Red,Fashion,Puma,2214.94,2.7,Delhi,No
+198,Realme 4K LED TV Pro,Electronics,Realme,37536.69,3.6,Jaipur,Yes
+199,Biba Aviator Sunglasses — Blue,Fashion,Biba,5490.37,3.3,Lucknow,Yes
+200,H&M Women's Sneakers — Black,Fashion,H&M,7385.13,3.5,Chennai,Yes
+201,H&M Formal Blazer — Green,Fashion,H&M,2095.14,3.4,Chandigarh,No
+202,Nestle Refined Sunflower Oil 200L,Grocery,Nestle,1691.65,4.1,Pune,Yes
+203,Godrej Dressing Table — Red,Furniture,Godrej,33839.87,3.4,Bengaluru,Yes
+204,Nike Printed Saree — White,Fashion,Nike,12998.7,2.9,Chennai,Yes
+205,Sleepwell King Size Mattress — Black,Furniture,Sleepwell,60248.77,4.7,Lucknow,Yes
+206,Durian Bookshelf Lite-Tier,Furniture,Durian,17913.45,4.2,Lucknow,Yes
+207,Dyson Juicer Neo,Home Appliances,Dyson,37457.87,3.1,Jaipur,No
+208,Havells Table Fan Ultra,Home Appliances,Havells,17572.16,4.5,Jaipur,Yes
+209,FabIndia Formal Blazer — Blue,Fashion,FabIndia,6162.34,3.2,Kolkata,No
+210,MTR Muesli 5g,Grocery,MTR,2622.58,2.6,Jaipur,No
+211,Godrej King Size Mattress — Grey,Furniture,Godrej,12970.64,2.7,Bengaluru,No
+212,iRobot Induction Cooktop Air,Home Appliances,iRobot,24510.01,4.9,Hyderabad,No
+213,Levi's Linen Shorts — Black,Fashion,Levi's,5333.97,3.4,Kolkata,Yes
+214,Allen Solly Men's Slim Fit Shirt — Silver,Fashion,Allen Solly,12120.49,4.6,Chandigarh,No
+215,Fortune Whole Wheat Atta 200kg,Grocery,Fortune,2754.16,3.7,Nagpur,Yes
+216,Morphy Richards Dishwasher Pro,Home Appliances,Morphy Richards,49896.48,2.5,Hyderabad,Yes
+217,Wipro Furniture Bar Stool Set — Red,Furniture,Wipro Furniture,39245.42,4.4,Hyderabad,No
+218,Samsung DSLR Camera SE,Electronics,Samsung,96022.28,4.1,Delhi,Yes
+219,Eureka Forbes Table Fan Pro,Home Appliances,Eureka Forbes,35050.96,3.9,Kochi,Yes
+220,W Men's Slim Fit Shirt — Red,Fashion,W,4779.76,3.9,Bengaluru,Yes
+221,Pepperfry Queen Size Bed — Red,Furniture,Pepperfry,49878.21,4.5,Ahmedabad,Yes
+222,Morphy Richards Mixer Grinder Mini,Home Appliances,Morphy Richards,21767.97,3.4,Kochi,Yes
+223,H&M Casual Hoodie — White,Fashion,H&M,9607.35,4.1,Indore,No
+224,Tata Corn Flakes 100g,Grocery,Tata,1038.45,4.1,Nagpur,No
+225,Butterfly Electric Kettle Z,Home Appliances,Butterfly,8108.01,4.3,Jaipur,Yes
+226,Allen Solly Women's Kurta Set — Grey,Fashion,Allen Solly,2832.27,2.6,Coimbatore,No
+227,Durian Modular Kitchen Cabinet — Blue,Furniture,Durian,24290.61,4.4,Hyderabad,No
+228,Levi's Women's Sneakers — Silver,Fashion,Levi's,1879.83,3.4,Coimbatore,No
+229,Crompton Toaster Oven Lite,Home Appliances,Crompton,27693.21,3.7,Coimbatore,No
+230,Oppo Action Camera Max,Electronics,Oppo,64874.77,5.0,Bengaluru,No
+231,H&M Denim Jacket — Silver,Fashion,H&M,8692.67,3.3,Lucknow,No
+232,Haldiram's Masala Combo Pack 250g,Grocery,Haldiram's,1360.29,4.3,Coimbatore,No
+233,Durian Wardrobe Mini-Door,Furniture,Durian,88241.4,4.9,Delhi,No
+234,Adidas Formal Trousers — Black,Fashion,Adidas,2112.3,4.0,Indore,No
+235,OnePlus Bluetooth Speaker Ultra,Electronics,OnePlus,116887.05,3.4,Kolkata,Yes
+236,Nilkamal Side Table Set of 2 — Silver,Furniture,Nilkamal,34736.18,4.4,Lucknow,Yes
+237,Pepperfry Bunk Bed — Silver,Furniture,Pepperfry,59160.34,3.1,Delhi,Yes
+238,Amul Olive Oil 500ml,Grocery,Amul,2742.74,2.8,Indore,No
+239,Havells Dishwasher Plus,Home Appliances,Havells,38412.75,5.0,Hyderabad,Yes
+240,Aashirvaad Masala Combo Pack 5g,Grocery,Aashirvaad,2698.68,3.6,Delhi,No
+241,Van Heusen Denim Jacket — Red,Fashion,Van Heusen,7184.58,4.7,Nagpur,Yes
+242,Patanjali Olive Oil 10ml,Grocery,Patanjali,394.72,3.0,Bengaluru,Yes
+243,Dyson Room Heater Prime,Home Appliances,Dyson,31816.44,3.7,Ahmedabad,Yes
+244,Godrej Queen Size Bed — Silver,Furniture,Godrej,37037.08,4.3,Jaipur,No
+245,Eureka Forbes Water Purifier Lite,Home Appliances,Eureka Forbes,53501.98,4.1,Jaipur,No
+246,Pepperfry Bookshelf Air-Tier,Furniture,Pepperfry,70662.14,4.1,Bengaluru,Yes
+247,iRobot Mixer Grinder Air,Home Appliances,iRobot,7528.53,2.9,Bengaluru,Yes
+248,Van Heusen Polo T-Shirt — Silver,Fashion,Van Heusen,12332.04,3.8,Chennai,Yes
+249,Allen Solly Sports Bra — Silver,Fashion,Allen Solly,1888.66,3.3,Ahmedabad,Yes
+250,Featherlite TV Unit Turbo,Furniture,Featherlite,84860.41,2.9,Chandigarh,No
+251,IKEA Ergonomic Office Chair — Black,Furniture,IKEA,5999.64,4.1,Lucknow,No
+252,Nestle Ghee 400g Jar,Grocery,Nestle,1928.97,3.7,Chandigarh,No
+253,Nike Polo T-Shirt — Grey,Fashion,Nike,10552.34,3.5,Jaipur,Yes
+254,OnePlus E-Reader SE,Electronics,OnePlus,72894.54,3.0,Lucknow,Yes
+255,Van Heusen Women's Sneakers — Green,Fashion,Van Heusen,12846.9,3.4,Kolkata,Yes
+256,Adidas Sports Bra — Black,Fashion,Adidas,4351.77,3.7,Chennai,No
+257,Fortune Toor Dal 1kg,Grocery,Fortune,895.19,3.5,Lucknow,No
+258,Fortune Instant Noodles Pack of 400,Grocery,Fortune,2172.42,3.0,Bengaluru,No
+259,HomeTown L-Shaped Sofa — Silver,Furniture,HomeTown,45767.58,2.7,Kolkata,No
+260,MTR Protein Bar Box of 250,Grocery,MTR,179.22,3.2,Lucknow,No
+261,Adidas Men's Slim Fit Shirt — Grey,Fashion,Adidas,1664.21,2.8,Chennai,No
+262,Kent Mixer Grinder SE,Home Appliances,Kent,3571.75,3.9,Pune,No
+263,Boat Soundbar Elite,Electronics,Boat,114777.42,3.2,Lucknow,Yes
+264,Aashirvaad Almond Milk 250ml,Grocery,Aashirvaad,2391.08,3.3,Pune,Yes
+265,Nestle Olive Oil 500ml,Grocery,Nestle,1517.23,2.6,Bengaluru,No
+266,iRobot Coffee Maker Lite,Home Appliances,iRobot,33658.32,3.8,Pune,No
+267,Saffola Muesli 12g,Grocery,Saffola,2532.47,4.0,Ahmedabad,No
+268,Wakefit L-Shaped Sofa — Grey,Furniture,Wakefit,3463.05,3.3,Delhi,No
+269,Wakefit Ergonomic Office Chair — Red,Furniture,Wakefit,43762.94,4.9,Indore,Yes
+270,Google Smart Display Lite,Electronics,Google,78871.73,4.3,Indore,No
+271,Parle Oats 1g Box,Grocery,Parle,1732.1,4.3,Hyderabad,Yes
+272,Kent Juicer Lite,Home Appliances,Kent,23181.44,3.0,Ahmedabad,No
+273,Oppo Tablet Prime,Electronics,Oppo,31496.58,3.3,Chandigarh,No
+274,Durian Bean Bag XXL — White,Furniture,Durian,42449.39,3.8,Ahmedabad,No
+275,Puma Track Pants — White,Fashion,Puma,12457.18,3.2,Chennai,Yes
+276,Peter England Printed Saree — Green,Fashion,Peter England,9252.35,3.3,Pune,No
+277,H&M Formal Blazer — Green,Fashion,H&M,7197.52,4.7,Kolkata,No
+278,Dabur Whole Wheat Atta 200kg,Grocery,Dabur,2866.55,2.7,Coimbatore,No
+279,Van Heusen Track Pants — White,Fashion,Van Heusen,2865.26,3.8,Coimbatore,No
+280,Aashirvaad Muesli 12g,Grocery,Aashirvaad,1774.37,3.1,Chandigarh,Yes
+281,Tata Toor Dal 500kg,Grocery,Tata,1013.99,3.7,Chandigarh,Yes
+282,Realme 4K LED TV SE,Electronics,Realme,98106.47,4.7,Jaipur,No
+283,Dabur Instant Noodles Pack of 200,Grocery,Dabur,1949.44,4.8,Delhi,Yes
+284,Wipro Furniture 3-Seater Sofa — White,Furniture,Wipro Furniture,38772.88,4.6,Coimbatore,Yes
+285,Morphy Richards Electric Kettle X,Home Appliances,Morphy Richards,52946.52,4.8,Coimbatore,Yes
+286,Sony Dash Cam Turbo,Electronics,Sony,16540.45,5.0,Chennai,No
+287,Sleepwell L-Shaped Sofa — White,Furniture,Sleepwell,76892.26,3.7,Hyderabad,Yes
+288,Zara Woolen Sweater — Green,Fashion,Zara,3566.26,3.0,Kochi,No
+289,Puma Printed Saree — White,Fashion,Puma,8058.12,4.1,Kolkata,No
+290,Pepperfry Queen Size Bed — Blue,Furniture,Pepperfry,60893.52,3.0,Bengaluru,No
+291,Allen Solly Men's Slim Fit Shirt — Silver,Fashion,Allen Solly,5170.39,3.6,Chennai,No
+292,Puma Formal Blazer — Black,Fashion,Puma,3620.73,3.4,Hyderabad,Yes
+293,JBL Portable Monitor Lite,Electronics,JBL,61108.78,3.8,Coimbatore,No
+294,Nothing Portable Monitor Neo,Electronics,Nothing,92385.5,3.0,Bengaluru,No
+295,Amul Muesli 250g,Grocery,Amul,1267.57,3.9,Jaipur,Yes
+296,Parle Muesli 2g,Grocery,Parle,1592.6,3.8,Pune,Yes
+297,Godrej 3-Seater Sofa — Grey,Furniture,Godrej,50192.13,3.8,Lucknow,Yes
+298,Patanjali Olive Oil 750ml,Grocery,Patanjali,379.54,3.0,Lucknow,No
+299,Realme E-Reader Z,Electronics,Realme,8816.55,2.8,Kolkata,No
+300,IKEA Modular Kitchen Cabinet — Blue,Furniture,IKEA,61202.56,3.3,Mumbai,No
+301,Levi's Printed Saree — Red,Fashion,Levi's,1226.47,3.6,Kochi,Yes
+302,IKEA Queen Size Bed — Blue,Furniture,IKEA,4791.67,3.5,Indore,Yes
+303,Kent Exhaust Fan Elite,Home Appliances,Kent,47932.42,4.8,Kolkata,Yes
+304,Nilkamal Recliner Chair — Black,Furniture,Nilkamal,17704.68,3.8,Ahmedabad,Yes
+305,Tata Basmati Rice 200kg,Grocery,Tata,1407.34,4.3,Kolkata,No
+306,MTR Masala Combo Pack 250g,Grocery,MTR,494.78,3.0,Coimbatore,Yes
+307,Nothing Action Camera Turbo,Electronics,Nothing,115023.99,4.7,Mumbai,Yes
+308,Aashirvaad Toor Dal 400kg,Grocery,Aashirvaad,134.52,4.0,Kochi,Yes
+309,Haldiram's Whole Wheat Atta 500kg,Grocery,Haldiram's,1336.09,3.8,Indore,Yes
+310,Britannia Dark Chocolate 10g Bar,Grocery,Britannia,2452.99,4.3,Pune,No
+311,Dabur Green Tea 6g Pack,Grocery,Dabur,1579.99,3.5,Chennai,Yes
+312,Zuari TV Unit Mini,Furniture,Zuari,61729.01,3.9,Mumbai,No
+313,iRobot Toaster Oven X,Home Appliances,iRobot,23363.8,2.9,Kolkata,Yes
+314,HomeTown Shoe Rack — Grey,Furniture,HomeTown,21829.32,4.6,Bengaluru,No
+315,Realme Action Camera SE,Electronics,Realme,83813.37,2.8,Hyderabad,No
+316,Patanjali Refined Sunflower Oil 750L,Grocery,Patanjali,2545.9,2.7,Kochi,Yes
+317,Sony USB-C Hub Mini,Electronics,Sony,90941.93,2.6,Delhi,Yes
+318,Wipro Furniture Modular Kitchen Cabinet — White,Furniture,Wipro Furniture,44185.69,4.7,Pune,No
+319,Xiaomi Power Bank X,Electronics,Xiaomi,18037.77,5.0,Jaipur,Yes
+320,Wipro Furniture Dining Table Set — Blue,Furniture,Wipro Furniture,82530.13,3.9,Indore,No
+321,Morphy Richards Table Fan Mini,Home Appliances,Morphy Richards,20270.87,3.2,Ahmedabad,No
+322,Philips Geyser Z,Home Appliances,Philips,46312.43,4.8,Pune,No
+323,Dyson Hair Dryer Air,Home Appliances,Dyson,12792.06,2.9,Chennai,No
+324,Zara Printed Saree — Silver,Fashion,Zara,3220.24,3.9,Hyderabad,No
+325,Featherlite Bean Bag XXL — Silver,Furniture,Featherlite,69174.74,3.7,Kochi,No
+326,Bajaj Room Heater Lite,Home Appliances,Bajaj,8384.75,3.9,Bengaluru,Yes
+327,IKEA Queen Size Bed — Grey,Furniture,IKEA,60801.97,4.4,Kolkata,Yes
+328,Aashirvaad Green Tea 1g Pack,Grocery,Aashirvaad,683.29,3.6,Mumbai,No
+329,Dyson Air Purifier Prime,Home Appliances,Dyson,30698.08,2.5,Ahmedabad,No
+330,Wakefit Ergonomic Office Chair — Red,Furniture,Wakefit,73556.84,4.2,Indore,Yes
+331,Apple Soundbar Lite,Electronics,Apple,36523.84,4.0,Chennai,No
+332,W Denim Jacket — Silver,Fashion,W,12482.08,3.6,Hyderabad,Yes
+333,FabIndia Denim Jacket — Green,Fashion,FabIndia,12893.27,4.1,Mumbai,Yes
+334,Crompton Exhaust Fan Prime,Home Appliances,Crompton,26598.48,4.1,Kochi,Yes
+335,JBL Action Camera Mini,Electronics,JBL,117763.26,3.9,Nagpur,Yes
+336,IKEA Shoe Rack — White,Furniture,IKEA,81311.02,4.2,Lucknow,No
+337,Levi's Denim Jacket — Green,Fashion,Levi's,12053.93,4.7,Lucknow,Yes
+338,Patanjali Basmati Rice 10kg,Grocery,Patanjali,1774.98,4.4,Kochi,No
+339,Sony 4K LED TV Turbo,Electronics,Sony,36449.59,4.6,Kolkata,No
+340,Pigeon Induction Cooktop Z,Home Appliances,Pigeon,54374.51,4.3,Ahmedabad,No
+341,Apple Action Camera Ultra,Electronics,Apple,125880.86,3.4,Indore,No
+342,Levi's Leather Belt — Grey,Fashion,Levi's,12904.84,3.7,Pune,No
+343,Bajaj Hair Dryer Mini,Home Appliances,Bajaj,21398.94,4.4,Chennai,Yes
+344,Apple Webcam Lite,Electronics,Apple,57309.0,4.5,Bengaluru,No
+345,Biba Cotton Chinos — Black,Fashion,Biba,364.98,3.3,Pune,No
+346,OnePlus Bluetooth Speaker Lite,Electronics,OnePlus,64930.44,3.9,Ahmedabad,No
+347,Samsung Bluetooth Speaker Neo,Electronics,Samsung,83354.86,4.0,Indore,No
+348,Dyson Air Fryer SE,Home Appliances,Dyson,21817.74,2.7,Coimbatore,Yes
+349,Sleepwell TV Unit Mini,Furniture,Sleepwell,35503.42,2.8,Chennai,No
+350,Bajaj Water Purifier Lite,Home Appliances,Bajaj,24358.45,3.6,Jaipur,Yes
+351,Peter England Polo T-Shirt — Green,Fashion,Peter England,8236.93,4.0,Hyderabad,No
+352,OnePlus Portable Monitor Pro,Electronics,OnePlus,142348.11,3.3,Lucknow,No
+353,Nike Women's Sneakers — Blue,Fashion,Nike,10655.54,4.6,Lucknow,Yes
+354,Biba Silk Scarf — Green,Fashion,Biba,2849.81,3.3,Kolkata,No
+355,Van Heusen Track Pants — Red,Fashion,Van Heusen,10230.07,3.3,Chennai,No
+356,H&M Formal Blazer — White,Fashion,H&M,7820.28,3.9,Chandigarh,Yes
+357,Pigeon Ceiling Fan Elite,Home Appliances,Pigeon,44033.56,4.6,Delhi,No
+358,Bajaj Air Fryer Ultra,Home Appliances,Bajaj,14494.35,2.9,Kolkata,No
+359,JBL VR Headset Elite,Electronics,JBL,87544.48,3.8,Coimbatore,No
+360,IKEA Recliner Chair — Green,Furniture,IKEA,80803.13,3.8,Chandigarh,Yes
+361,Xiaomi Mechanical Keyboard Lite,Electronics,Xiaomi,97225.48,2.6,Chandigarh,No
+362,W Cotton Chinos — Black,Fashion,W,1551.3,3.1,Kochi,Yes
+363,Kent Exhaust Fan Elite,Home Appliances,Kent,42659.95,4.0,Ahmedabad,Yes
+364,Levi's Track Pants — Black,Fashion,Levi's,4050.99,4.8,Delhi,Yes
+365,Patanjali Dark Chocolate 250g Bar,Grocery,Patanjali,1384.61,3.0,Jaipur,No
+366,Philips Coffee Maker X,Home Appliances,Philips,38563.57,3.3,Chennai,Yes
+367,Samsung Wireless Mouse Mini,Electronics,Samsung,16848.72,4.5,Coimbatore,Yes
+368,Nilkamal Modular Kitchen Cabinet — White,Furniture,Nilkamal,31126.09,3.6,Jaipur,Yes
+369,Butterfly Electric Kettle Lite,Home Appliances,Butterfly,35512.96,3.6,Mumbai,Yes
+370,Eureka Forbes Juicer SE,Home Appliances,Eureka Forbes,1040.19,3.0,Chennai,Yes
+371,Godrej Modular Kitchen Cabinet — White,Furniture,Godrej,34188.79,3.0,Delhi,No
+372,iRobot Toaster Oven Turbo,Home Appliances,iRobot,21863.25,3.5,Delhi,No
+373,Nike Silk Scarf — White,Fashion,Nike,10633.48,4.3,Chennai,Yes
+374,Patanjali Toor Dal 10kg,Grocery,Patanjali,940.15,3.0,Kochi,Yes
+375,Durian Dressing Table — Red,Furniture,Durian,14131.32,3.5,Bengaluru,No
+376,Wipro Furniture TV Unit Prime,Furniture,Wipro Furniture,16683.17,3.2,Bengaluru,No
+377,Eureka Forbes Mixer Grinder Air,Home Appliances,Eureka Forbes,20258.92,2.5,Bengaluru,Yes
+378,iRobot Sandwich Maker Mini,Home Appliances,iRobot,27626.37,4.2,Kolkata,No
+379,Bajaj Water Purifier Turbo,Home Appliances,Bajaj,2471.65,4.4,Chennai,Yes
+380,Allen Solly Sports Bra — Silver,Fashion,Allen Solly,2435.25,3.6,Kochi,No
+381,Sleepwell Study Desk — Red,Furniture,Sleepwell,12049.19,4.4,Nagpur,No
+382,IKEA Side Table Set of 2 — Red,Furniture,IKEA,21230.69,3.6,Kochi,Yes
+383,Levi's Woolen Sweater — Silver,Fashion,Levi's,4725.93,4.5,Jaipur,Yes
+384,MTR Protein Bar Box of 12,Grocery,MTR,1074.27,4.3,Chandigarh,No
+385,Nestle Green Tea 10g Pack,Grocery,Nestle,2446.3,4.5,Lucknow,No
+386,Wakefit Bar Stool Set — Red,Furniture,Wakefit,16816.21,4.9,Chennai,No
+387,Wakefit King Size Mattress — Green,Furniture,Wakefit,73734.92,2.8,Indore,No
+388,Sony Tablet X,Electronics,Sony,129977.78,3.1,Kochi,No
+389,Parle Almond Milk 750ml,Grocery,Parle,456.4,4.1,Chandigarh,No
+390,Morphy Richards Water Purifier Mini,Home Appliances,Morphy Richards,43866.25,4.4,Kolkata,No
+391,Nike Track Pants — Silver,Fashion,Nike,7689.84,4.7,Nagpur,Yes
+392,Butterfly Room Heater Air,Home Appliances,Butterfly,4231.52,3.8,Hyderabad,No
+393,Amul Peanut Butter 250g,Grocery,Amul,2490.21,3.3,Lucknow,Yes
+394,HomeTown Bean Bag XXL — Green,Furniture,HomeTown,69077.35,2.6,Chandigarh,No
+395,Apple 4K LED TV Elite,Electronics,Apple,68748.46,5.0,Kolkata,Yes
+396,Parle Dark Chocolate 5g Bar,Grocery,Parle,2626.79,4.7,Delhi,No
+397,H&M Casual Hoodie — Green,Fashion,H&M,11777.26,2.9,Kolkata,No
+398,Saffola Refined Sunflower Oil 12L,Grocery,Saffola,317.12,3.0,Delhi,Yes
+399,Urban Ladder King Size Mattress — Green,Furniture,Urban Ladder,41164.89,2.5,Pune,Yes
+400,Pigeon Induction Cooktop Elite,Home Appliances,Pigeon,4637.89,3.5,Kochi,Yes
+401,LG Mechanical Keyboard Plus,Electronics,LG,20999.83,4.4,Indore,Yes
+402,Aashirvaad Olive Oil 400ml,Grocery,Aashirvaad,60.12,4.1,Jaipur,No
+403,Parle Green Tea 500g Pack,Grocery,Parle,1861.05,3.6,Hyderabad,Yes
+404,OnePlus Smart Watch Turbo,Electronics,OnePlus,109635.37,3.4,Kolkata,No
+405,MTR Peanut Butter 6g,Grocery,MTR,284.71,3.9,Lucknow,No
+406,Nothing Portable Monitor Ultra,Electronics,Nothing,77902.49,3.8,Kochi,No
+407,FabIndia Women's Kurta Set — Grey,Fashion,FabIndia,11702.49,4.9,Jaipur,No
+408,Xiaomi Smart Display Mini,Electronics,Xiaomi,89291.5,3.8,Mumbai,No
+409,Zara Ethnic Lehenga Set — Grey,Fashion,Zara,10953.96,3.6,Ahmedabad,Yes
+410,Philips Air Purifier Turbo,Home Appliances,Philips,4459.27,3.2,Mumbai,Yes
+411,iRobot Air Fryer Mini,Home Appliances,iRobot,39423.5,4.4,Kolkata,No
+412,Nothing Wireless Charger Prime,Electronics,Nothing,92598.03,3.2,Chennai,Yes
+413,Urban Ladder Bookshelf Prime-Tier,Furniture,Urban Ladder,30753.03,4.0,Indore,Yes
+414,Van Heusen Linen Shorts — Green,Fashion,Van Heusen,12407.54,3.1,Hyderabad,Yes
+415,Philips Coffee Maker Turbo,Home Appliances,Philips,33797.72,3.3,Kochi,Yes
+416,Samsung Tablet X,Electronics,Samsung,2195.92,3.7,Pune,No
+417,Patanjali Green Tea 12g Pack,Grocery,Patanjali,2350.25,3.2,Coimbatore,Yes
+418,LG Action Camera Plus,Electronics,LG,78815.2,3.2,Lucknow,Yes
+419,Morphy Richards Sandwich Maker Neo,Home Appliances,Morphy Richards,3803.8,4.6,Bengaluru,No
+420,Dabur Toor Dal 400kg,Grocery,Dabur,2033.09,2.8,Kochi,Yes
+421,Samsung DSLR Camera Pro,Electronics,Samsung,71027.81,3.5,Bengaluru,Yes
+422,Realme Action Camera Ultra,Electronics,Realme,48608.4,3.5,Kochi,No
+423,H&M Formal Blazer — Silver,Fashion,H&M,1815.39,4.2,Mumbai,Yes
+424,Britannia Whole Wheat Atta 500kg,Grocery,Britannia,239.3,3.7,Chennai,No
+425,H&M Sports Bra — Blue,Fashion,H&M,400.21,3.0,Lucknow,No
+426,Urban Ladder Side Table Set of 2 — Silver,Furniture,Urban Ladder,54067.8,3.7,Indore,Yes
+427,Urban Ladder Bookshelf Pro-Tier,Furniture,Urban Ladder,84049.98,2.6,Ahmedabad,No
+428,LG Smartphone Z,Electronics,LG,98765.93,4.6,Kochi,No
+429,Xiaomi Soundbar Ultra,Electronics,Xiaomi,63261.47,4.9,Bengaluru,No
+430,Samsung DSLR Camera Air,Electronics,Samsung,78203.0,4.3,Pune,No
+431,Google Smart Watch Prime,Electronics,Google,20459.32,4.5,Delhi,Yes
+432,Butterfly Induction Cooktop Ultra,Home Appliances,Butterfly,16607.84,4.6,Coimbatore,No
+433,Biba Woolen Sweater — Silver,Fashion,Biba,3265.86,4.9,Bengaluru,Yes
+434,Aashirvaad Honey 750g Jar,Grocery,Aashirvaad,1416.39,3.5,Ahmedabad,No
+435,Amul Dark Chocolate 750g Bar,Grocery,Amul,820.48,2.8,Bengaluru,No
+436,IKEA Dining Table Set — Grey,Furniture,IKEA,77377.45,2.9,Kochi,Yes
+437,W Crossbody Bag — Black,Fashion,W,8899.23,3.2,Bengaluru,Yes
+438,Morphy Richards Table Fan X,Home Appliances,Morphy Richards,30615.55,2.7,Delhi,Yes
+439,Samsung Wireless Earbuds Air,Electronics,Samsung,117252.52,3.1,Hyderabad,No
+440,FabIndia Denim Jacket — Red,Fashion,FabIndia,7742.71,4.8,Delhi,Yes
+441,Xiaomi E-Reader Z,Electronics,Xiaomi,19753.34,4.8,Nagpur,No
+442,Samsung E-Reader Pro,Electronics,Samsung,25613.39,3.9,Nagpur,No
+443,Dyson Exhaust Fan Mini,Home Appliances,Dyson,23924.19,3.4,Coimbatore,Yes
+444,Peter England Woolen Sweater — White,Fashion,Peter England,739.05,4.0,Hyderabad,No
+445,Crompton Table Fan Elite,Home Appliances,Crompton,4104.07,3.2,Bengaluru,No
+446,Parle Olive Oil 10ml,Grocery,Parle,1904.56,4.5,Indore,Yes
+447,Pigeon Room Heater Elite,Home Appliances,Pigeon,30311.87,3.7,Coimbatore,No
+448,Prestige Electric Kettle Pro,Home Appliances,Prestige,18082.16,3.0,Coimbatore,No
+449,JBL Soundbar Neo,Electronics,JBL,115141.9,5.0,Bengaluru,Yes
+450,Parle Oats 200g Box,Grocery,Parle,1616.86,4.5,Kochi,Yes
+451,Nestle Almond Milk 250ml,Grocery,Nestle,2806.95,5.0,Bengaluru,Yes
+452,Nestle Instant Noodles Pack of 12,Grocery,Nestle,2102.77,4.8,Mumbai,No
+453,Zuari Bookshelf Turbo-Tier,Furniture,Zuari,85455.43,4.6,Indore,No
+454,Wakefit TV Unit Elite,Furniture,Wakefit,5339.81,2.6,Lucknow,Yes
+455,Realme Smart Display Pro,Electronics,Realme,50093.23,4.0,Indore,Yes
+456,Van Heusen Formal Trousers — Grey,Fashion,Van Heusen,11021.41,3.3,Mumbai,Yes
+457,Wipro Furniture Bookshelf Z-Tier,Furniture,Wipro Furniture,11760.01,3.8,Pune,Yes
+458,Van Heusen Ethnic Lehenga Set — Red,Fashion,Van Heusen,1582.11,3.3,Bengaluru,Yes
+459,Butterfly Geyser Mini,Home Appliances,Butterfly,17995.76,4.3,Ahmedabad,No
+460,Parle Protein Bar Box of 5,Grocery,Parle,1156.53,4.3,Chennai,Yes
+461,Haldiram's Basmati Rice 12kg,Grocery,Haldiram's,2846.94,3.5,Indore,Yes
+462,Nestle Instant Noodles Pack of 400,Grocery,Nestle,689.73,3.9,Coimbatore,No
+463,Patanjali Refined Sunflower Oil 10L,Grocery,Patanjali,1062.95,3.3,Chandigarh,Yes
+464,Nike Men's Slim Fit Shirt — Silver,Fashion,Nike,2961.99,4.2,Pune,No
+465,Oppo Smartphone Pro,Electronics,Oppo,58196.6,4.3,Bengaluru,No
+466,Crompton Room Heater Prime,Home Appliances,Crompton,21142.84,4.6,Indore,Yes
+467,Amul Refined Sunflower Oil 1L,Grocery,Amul,909.11,3.3,Delhi,Yes
+468,Zara Ethnic Lehenga Set — White,Fashion,Zara,9595.21,3.9,Coimbatore,Yes
+469,Puma Silk Scarf — Blue,Fashion,Puma,9246.21,3.6,Chandigarh,Yes
+470,Durian TV Unit Pro,Furniture,Durian,10909.69,3.0,Hyderabad,No
+471,Wipro Furniture Modular Kitchen Cabinet — Silver,Furniture,Wipro Furniture,60131.61,3.2,Delhi,Yes
+472,Eureka Forbes Table Fan Air,Home Appliances,Eureka Forbes,27408.4,2.6,Mumbai,No
+473,Sony VR Headset Elite,Electronics,Sony,30350.38,2.6,Bengaluru,No
+474,JBL Smart Watch Plus,Electronics,JBL,117838.05,3.7,Coimbatore,No
+475,Nothing Wireless Charger SE,Electronics,Nothing,28138.74,4.7,Pune,Yes
+476,Dyson Hand Blender Elite,Home Appliances,Dyson,26005.14,3.1,Chennai,Yes
+477,Haldiram's Toor Dal 2kg,Grocery,Haldiram's,2015.37,4.5,Kolkata,Yes
+478,IKEA Bunk Bed — Grey,Furniture,IKEA,47986.24,4.9,Chandigarh,No
+479,Urban Ladder L-Shaped Sofa — Silver,Furniture,Urban Ladder,8947.04,4.8,Kochi,Yes
+480,Zuari King Size Mattress — Grey,Furniture,Zuari,52289.72,5.0,Bengaluru,Yes
+481,Bajaj Electric Kettle Ultra,Home Appliances,Bajaj,44617.57,2.8,Kolkata,Yes
+482,Havells Induction Cooktop Air,Home Appliances,Havells,33050.58,3.3,Kochi,Yes
+483,Boat Wireless Charger SE,Electronics,Boat,83031.1,4.6,Ahmedabad,No
+484,Oppo VR Headset Turbo,Electronics,Oppo,78622.02,3.5,Kolkata,Yes
+485,Nestle Protein Bar Box of 400,Grocery,Nestle,2282.83,4.8,Coimbatore,Yes
+486,Godrej Coffee Table — Grey,Furniture,Godrej,49134.75,3.4,Kolkata,No
+487,Butterfly Geyser Turbo,Home Appliances,Butterfly,33804.75,2.6,Chennai,No
+488,Nestle Muesli 6g,Grocery,Nestle,2091.01,2.6,Coimbatore,No
+489,Tata Pasta 200g Pack,Grocery,Tata,2693.8,2.6,Nagpur,No
+490,Peter England Track Pants — Grey,Fashion,Peter England,9140.52,2.7,Nagpur,Yes
+491,Dabur Masala Combo Pack 250g,Grocery,Dabur,833.56,3.5,Chandigarh,Yes
+492,Amul Mixed Dry Fruits 500g,Grocery,Amul,2231.16,4.4,Nagpur,No
+493,Realme 4K LED TV Max,Electronics,Realme,47011.9,3.8,Bengaluru,Yes
+494,MTR Mixed Dry Fruits 1g,Grocery,MTR,774.49,3.6,Coimbatore,No
+495,Dabur Corn Flakes 750g,Grocery,Dabur,1532.19,4.1,Delhi,Yes
+496,Patanjali Pasta 400g Pack,Grocery,Patanjali,1357.25,4.9,Jaipur,No
+497,Zara Leather Belt — Green,Fashion,Zara,10851.05,2.7,Mumbai,No
+498,OnePlus Dash Cam Z,Electronics,OnePlus,144754.18,4.6,Chandigarh,Yes
+499,Dabur Ghee 100g Jar,Grocery,Dabur,94.44,4.5,Indore,Yes
+500,Bajaj Electric Kettle Turbo,Home Appliances,Bajaj,44205.87,3.1,Lucknow,No
+501,W Ethnic Lehenga Set — Grey,Fashion,W,4727.61,3.1,Jaipur,No
+502,Zuari Bunk Bed — Red,Furniture,Zuari,11002.47,3.8,Chandigarh,No
+503,Featherlite Bar Stool Set — Red,Furniture,Featherlite,26874.57,4.2,Jaipur,Yes
+504,Peter England Women's Sneakers — Grey,Fashion,Peter England,3815.44,4.1,Coimbatore,No
+505,Fortune Olive Oil 10ml,Grocery,Fortune,2701.67,4.5,Indore,No
+506,FabIndia Running Shoes — Green,Fashion,FabIndia,622.28,3.7,Chennai,No
+507,Crompton Exhaust Fan X,Home Appliances,Crompton,2713.29,4.3,Lucknow,Yes
+508,Van Heusen Polo T-Shirt — Green,Fashion,Van Heusen,7088.87,4.5,Coimbatore,No
+509,Wakefit TV Unit Air,Furniture,Wakefit,59869.09,3.9,Chennai,Yes
+510,Bajaj Hand Blender X,Home Appliances,Bajaj,44611.24,4.4,Bengaluru,No
+511,Xiaomi Mechanical Keyboard Ultra,Electronics,Xiaomi,111758.38,3.3,Indore,No
+512,Peter England Formal Blazer — Silver,Fashion,Peter England,6188.76,2.8,Mumbai,Yes
+513,Havells Sandwich Maker Max,Home Appliances,Havells,47817.38,3.5,Chennai,No
+514,OnePlus Tablet Ultra,Electronics,OnePlus,51728.15,5.0,Coimbatore,No
+515,Patanjali Honey 2g Jar,Grocery,Patanjali,1480.19,4.1,Bengaluru,No
+516,Samsung E-Reader Plus,Electronics,Samsung,31801.66,4.4,Lucknow,Yes
+517,Philips Induction Cooktop Turbo,Home Appliances,Philips,24306.16,3.6,Kolkata,No
+518,Dyson Mixer Grinder Prime,Home Appliances,Dyson,11607.25,3.4,Mumbai,No
+519,Urban Ladder Ergonomic Office Chair — Green,Furniture,Urban Ladder,2361.9,4.3,Hyderabad,No
+520,Zara Cotton Chinos — Blue,Fashion,Zara,6691.37,3.3,Delhi,Yes
+521,Peter England Woolen Sweater — Green,Fashion,Peter England,6906.66,3.8,Kolkata,Yes
+522,Nike Casual Hoodie — Grey,Fashion,Nike,2692.01,4.9,Coimbatore,No
+523,Xiaomi DSLR Camera X,Electronics,Xiaomi,147738.49,3.0,Mumbai,Yes
+524,LG Wireless Earbuds SE,Electronics,LG,131542.35,3.1,Ahmedabad,Yes
+525,IKEA Study Desk — Green,Furniture,IKEA,75577.56,2.6,Delhi,No
+526,Crompton Robot Vacuum Prime,Home Appliances,Crompton,14497.42,4.3,Hyderabad,Yes
+527,W Cotton Chinos — Green,Fashion,W,6906.93,4.1,Kochi,Yes
+528,Philips Sandwich Maker X,Home Appliances,Philips,34278.23,3.2,Indore,Yes
+529,Havells Dishwasher Ultra,Home Appliances,Havells,42964.37,4.6,Hyderabad,No
+530,Prestige Electric Kettle Pro,Home Appliances,Prestige,30508.12,4.8,Kochi,No
+531,Allen Solly Men's Slim Fit Shirt — Black,Fashion,Allen Solly,8828.74,4.8,Nagpur,No
+532,Aashirvaad Olive Oil 2ml,Grocery,Aashirvaad,2179.64,2.8,Chennai,Yes
+533,Prestige Hand Blender Elite,Home Appliances,Prestige,3513.35,4.5,Nagpur,Yes
+534,Biba Women's Sneakers — Blue,Fashion,Biba,9678.46,2.7,Indore,Yes
+535,OnePlus 4K LED TV Neo,Electronics,OnePlus,53949.35,3.6,Lucknow,No
+536,LG Wireless Mouse Lite,Electronics,LG,17516.88,3.5,Jaipur,No
+537,Pigeon Geyser Z,Home Appliances,Pigeon,23657.3,4.7,Bengaluru,Yes
+538,Haldiram's Whole Wheat Atta 5kg,Grocery,Haldiram's,342.41,4.8,Jaipur,No
+539,Nestle Almond Milk 250ml,Grocery,Nestle,1847.07,4.7,Coimbatore,Yes
+540,Morphy Richards Robot Vacuum SE,Home Appliances,Morphy Richards,24684.28,2.7,Chandigarh,No
+541,Oppo Soundbar Z,Electronics,Oppo,111670.76,4.3,Hyderabad,No
+542,Sleepwell Bar Stool Set — Black,Furniture,Sleepwell,40089.62,4.3,Jaipur,No
+543,Bajaj Table Fan Turbo,Home Appliances,Bajaj,3756.48,4.1,Bengaluru,No
+544,Bajaj Water Purifier Z,Home Appliances,Bajaj,27446.32,3.1,Chennai,Yes
+545,Urban Ladder Modular Kitchen Cabinet — Green,Furniture,Urban Ladder,35319.11,4.5,Delhi,No
+546,Eureka Forbes Coffee Maker Max,Home Appliances,Eureka Forbes,47226.14,3.6,Delhi,No
+547,Apple USB-C Hub SE,Electronics,Apple,5855.87,3.9,Nagpur,Yes
+548,Zuari Coffee Table — Red,Furniture,Zuari,51484.27,4.1,Jaipur,No
+549,Levi's Polo T-Shirt — Grey,Fashion,Levi's,6070.64,3.9,Lucknow,No
+550,Van Heusen Woolen Sweater — Black,Fashion,Van Heusen,1536.45,4.1,Mumbai,No
+551,FabIndia Aviator Sunglasses — Red,Fashion,FabIndia,6928.21,4.3,Mumbai,Yes
+552,Bajaj Juicer Max,Home Appliances,Bajaj,14581.48,3.0,Delhi,No
+553,Amul Mixed Dry Fruits 12g,Grocery,Amul,1036.64,4.4,Mumbai,Yes
+554,Morphy Richards Hair Dryer Prime,Home Appliances,Morphy Richards,8096.27,3.7,Ahmedabad,Yes
+555,Durian Garden Swing — Blue,Furniture,Durian,83343.64,4.5,Coimbatore,Yes
+556,Nilkamal Bookshelf Max-Tier,Furniture,Nilkamal,36090.69,4.0,Coimbatore,No
+557,Durian Dressing Table — Red,Furniture,Durian,82599.1,4.4,Chennai,No
+558,Peter England Woolen Sweater — Grey,Fashion,Peter England,1992.82,3.5,Kochi,No
+559,Pepperfry Modular Kitchen Cabinet — Green,Furniture,Pepperfry,21125.15,3.0,Kochi,No
+560,FabIndia Running Shoes — Green,Fashion,FabIndia,8555.1,4.9,Ahmedabad,No
+561,LG Wireless Charger Elite,Electronics,LG,87628.54,4.9,Kochi,No
+562,Wakefit Dressing Table — Grey,Furniture,Wakefit,3122.81,2.8,Kolkata,Yes
+563,Nothing Wireless Earbuds Ultra,Electronics,Nothing,40412.25,4.5,Chennai,No
+564,Tata Dark Chocolate 10g Bar,Grocery,Tata,2268.65,2.6,Nagpur,No
+565,Google Wireless Charger Air,Electronics,Google,34032.95,4.1,Kolkata,Yes
+566,Wipro Furniture Coffee Table — Green,Furniture,Wipro Furniture,60474.43,4.8,Kolkata,No
+567,Adidas Women's Kurta Set — Black,Fashion,Adidas,9743.61,3.0,Nagpur,No
+568,Parle Corn Flakes 400g,Grocery,Parle,1655.17,4.0,Indore,Yes
+569,Nike Formal Trousers — Green,Fashion,Nike,1244.76,4.9,Kochi,Yes
+570,Dyson Juicer Plus,Home Appliances,Dyson,30966.65,2.8,Lucknow,No
+571,LG E-Reader X,Electronics,LG,140654.42,2.6,Coimbatore,No
+572,IKEA Bar Stool Set — Grey,Furniture,IKEA,60245.34,3.7,Lucknow,No
+573,Oppo Wireless Mouse Prime,Electronics,Oppo,33383.32,3.0,Delhi,Yes
+574,iRobot Table Fan SE,Home Appliances,iRobot,5782.45,3.1,Hyderabad,No
+575,Biba Aviator Sunglasses — White,Fashion,Biba,12367.92,4.0,Jaipur,Yes
+576,Nothing Mechanical Keyboard Elite,Electronics,Nothing,36431.01,4.1,Coimbatore,Yes
+577,Nothing Wireless Mouse SE,Electronics,Nothing,137430.9,4.9,Kolkata,No
+578,Wipro Furniture Coffee Table — Black,Furniture,Wipro Furniture,82196.56,4.6,Pune,No
+579,Dyson Air Fryer Mini,Home Appliances,Dyson,11233.17,3.8,Delhi,Yes
+580,Sleepwell Ergonomic Office Chair — Green,Furniture,Sleepwell,7760.52,4.2,Indore,Yes
+581,Philips Ceiling Fan Prime,Home Appliances,Philips,45717.18,4.7,Kochi,No
+582,Oppo Tablet Pro,Electronics,Oppo,69153.17,3.3,Delhi,Yes
+583,OnePlus Webcam Prime,Electronics,OnePlus,11030.09,4.6,Coimbatore,No
+584,Crompton Coffee Maker Mini,Home Appliances,Crompton,22720.08,3.3,Kolkata,Yes
+585,IKEA Bar Stool Set — Black,Furniture,IKEA,68523.53,4.0,Kochi,Yes
+586,Adidas Cotton Chinos — Silver,Fashion,Adidas,10292.53,3.3,Delhi,No
+587,Crompton Exhaust Fan Air,Home Appliances,Crompton,36610.2,3.7,Ahmedabad,Yes
+588,Haldiram's Almond Milk 100ml,Grocery,Haldiram's,909.32,4.1,Chennai,No
+589,Realme Wireless Charger Lite,Electronics,Realme,18922.66,2.5,Lucknow,No
+590,Sleepwell Queen Size Bed — Silver,Furniture,Sleepwell,20483.65,4.4,Kochi,No
+591,Saffola Olive Oil 5ml,Grocery,Saffola,512.07,3.1,Nagpur,No
+592,Aashirvaad Honey 6g Jar,Grocery,Aashirvaad,2405.19,4.6,Nagpur,No
+593,Godrej Coffee Table — Green,Furniture,Godrej,7926.92,2.7,Kochi,No
+594,Biba Running Shoes — Green,Fashion,Biba,8623.51,2.8,Lucknow,Yes
+595,Patanjali Pasta 750g Pack,Grocery,Patanjali,1008.22,4.1,Kochi,Yes
+596,Zuari Recliner Chair — Grey,Furniture,Zuari,29836.32,3.6,Mumbai,No
+597,MTR Ghee 200g Jar,Grocery,MTR,2525.09,2.8,Kochi,No
+598,Morphy Richards Coffee Maker Neo,Home Appliances,Morphy Richards,42791.37,3.7,Delhi,Yes
+599,Godrej Wardrobe Air-Door,Furniture,Godrej,74726.04,4.7,Hyderabad,No
+600,Oppo Bluetooth Speaker Pro,Electronics,Oppo,127512.3,4.1,Nagpur,No
+601,Urban Ladder 3-Seater Sofa — Red,Furniture,Urban Ladder,24933.24,4.7,Ahmedabad,No
+602,Patanjali Almond Milk 10ml,Grocery,Patanjali,2677.22,4.0,Nagpur,No
+603,Amul Olive Oil 100ml,Grocery,Amul,303.4,3.4,Mumbai,Yes
+604,Featherlite TV Unit Z,Furniture,Featherlite,47243.03,3.6,Bengaluru,Yes
+605,Kent Mixer Grinder Ultra,Home Appliances,Kent,42070.8,3.1,Chennai,No
+606,Tata Mixed Dry Fruits 100g,Grocery,Tata,2725.5,3.4,Jaipur,No
+607,Samsung Wireless Mouse Max,Electronics,Samsung,105707.57,3.8,Nagpur,No
+608,Puma Sports Bra — Red,Fashion,Puma,2506.89,4.1,Pune,Yes
+609,Wakefit Bunk Bed — White,Furniture,Wakefit,47439.72,3.4,Nagpur,No
+610,Morphy Richards Dishwasher Pro,Home Appliances,Morphy Richards,27998.56,2.8,Bengaluru,Yes
+611,Realme Webcam Ultra,Electronics,Realme,22959.94,2.9,Lucknow,Yes
+612,Saffola Instant Noodles Pack of 12,Grocery,Saffola,370.94,4.2,Jaipur,Yes
+613,Nilkamal Dressing Table — Black,Furniture,Nilkamal,23441.99,2.8,Lucknow,Yes
+614,Parle Olive Oil 1ml,Grocery,Parle,2675.32,2.9,Bengaluru,No
+615,Britannia Almond Milk 400ml,Grocery,Britannia,2907.84,4.1,Coimbatore,No
+616,Xiaomi E-Reader Turbo,Electronics,Xiaomi,148918.99,4.7,Bengaluru,Yes
+617,Eureka Forbes Induction Cooktop Z,Home Appliances,Eureka Forbes,32378.42,4.4,Lucknow,No
+618,Haldiram's Instant Noodles Pack of 750,Grocery,Haldiram's,1803.12,2.7,Kolkata,No
+619,Aashirvaad Basmati Rice 10kg,Grocery,Aashirvaad,1584.32,4.8,Chandigarh,No
+620,Nestle Toor Dal 5kg,Grocery,Nestle,1445.48,4.0,Mumbai,Yes
+621,JBL Tablet Turbo,Electronics,JBL,81122.25,2.5,Indore,No
+622,Durian Recliner Chair — Grey,Furniture,Durian,5821.57,3.8,Hyderabad,No
+623,Kent Hair Dryer Z,Home Appliances,Kent,40982.56,4.4,Kochi,Yes
+624,Bajaj Hand Blender Elite,Home Appliances,Bajaj,42308.55,4.8,Delhi,No
+625,Sleepwell Dressing Table — Silver,Furniture,Sleepwell,18632.85,4.3,Indore,Yes
+626,Sleepwell Study Desk — Red,Furniture,Sleepwell,2632.08,4.1,Kochi,No
+627,Kent Robot Vacuum Lite,Home Appliances,Kent,23892.08,4.0,Chennai,No
+628,Pepperfry Bar Stool Set — Silver,Furniture,Pepperfry,89277.28,3.5,Hyderabad,No
+629,Sleepwell L-Shaped Sofa — White,Furniture,Sleepwell,34577.74,3.9,Chennai,No
+630,Pepperfry Bunk Bed — Green,Furniture,Pepperfry,14149.03,4.7,Delhi,Yes
+631,Pigeon Electric Kettle Max,Home Appliances,Pigeon,12422.63,3.5,Pune,Yes
+632,Saffola Basmati Rice 2kg,Grocery,Saffola,2475.13,3.7,Lucknow,No
+633,Apple Webcam Ultra,Electronics,Apple,55938.85,4.0,Kochi,No
+634,Eureka Forbes Sandwich Maker Plus,Home Appliances,Eureka Forbes,39368.04,4.0,Indore,Yes
+635,Morphy Richards Air Purifier Ultra,Home Appliances,Morphy Richards,46899.77,4.8,Ahmedabad,No
+636,Tata Muesli 100g,Grocery,Tata,1563.87,3.1,Bengaluru,Yes
+637,Allen Solly Men's Slim Fit Shirt — White,Fashion,Allen Solly,1401.9,3.2,Kolkata,No
+638,Crompton Hair Dryer Ultra,Home Appliances,Crompton,28860.65,4.3,Delhi,Yes
+639,Wakefit Modular Kitchen Cabinet — Red,Furniture,Wakefit,32631.38,4.9,Chennai,Yes
+640,Urban Ladder Side Table Set of 2 — Blue,Furniture,Urban Ladder,52590.79,3.2,Kolkata,Yes
+641,Godrej King Size Mattress — Silver,Furniture,Godrej,31916.0,2.8,Ahmedabad,No
+642,Zuari Wardrobe X-Door,Furniture,Zuari,40962.64,3.4,Jaipur,Yes
+643,Nike Woolen Sweater — Red,Fashion,Nike,11246.7,3.7,Chennai,Yes
+644,Butterfly Steam Iron Mini,Home Appliances,Butterfly,38802.74,4.5,Kolkata,No
+645,Sleepwell Ergonomic Office Chair — Green,Furniture,Sleepwell,75230.58,3.1,Delhi,No
+646,H&M Sports Bra — White,Fashion,H&M,6351.25,3.4,Coimbatore,No
+647,Haldiram's Mixed Dry Fruits 750g,Grocery,Haldiram's,2219.8,3.1,Hyderabad,No
+648,MTR Mixed Dry Fruits 10g,Grocery,MTR,2513.9,3.4,Indore,Yes
+649,Apple Smart Display Turbo,Electronics,Apple,1489.24,4.6,Mumbai,No
+650,Puma Women's Sneakers — Blue,Fashion,Puma,11705.14,4.7,Lucknow,No
+651,Bajaj Sandwich Maker Plus,Home Appliances,Bajaj,22364.07,4.4,Bengaluru,Yes
+652,Durian L-Shaped Sofa — Red,Furniture,Durian,4864.51,3.4,Nagpur,Yes
+653,Philips Sandwich Maker Elite,Home Appliances,Philips,17907.3,2.5,Chandigarh,Yes
+654,Eureka Forbes Robot Vacuum Neo,Home Appliances,Eureka Forbes,20397.85,4.7,Bengaluru,No
+655,Dabur Pasta 400g Pack,Grocery,Dabur,1051.94,3.0,Kolkata,Yes
+656,Pigeon Room Heater Neo,Home Appliances,Pigeon,47103.47,3.2,Bengaluru,Yes
+657,Featherlite Shoe Rack — Grey,Furniture,Featherlite,10787.54,3.2,Hyderabad,No
+658,Havells Induction Cooktop Z,Home Appliances,Havells,52784.82,2.9,Indore,Yes
+659,Saffola Pasta 5g Pack,Grocery,Saffola,2985.85,4.6,Ahmedabad,No
+660,Prestige Hand Blender Prime,Home Appliances,Prestige,47329.81,2.6,Delhi,Yes
+661,Xiaomi Webcam Elite,Electronics,Xiaomi,125925.27,2.7,Kochi,No
+662,Biba Casual Hoodie — Red,Fashion,Biba,7379.14,4.5,Pune,Yes
+663,Philips Room Heater Air,Home Appliances,Philips,37632.55,4.0,Lucknow,Yes
+664,Biba Women's Sneakers — Green,Fashion,Biba,6781.65,4.4,Jaipur,Yes
+665,Eureka Forbes Air Fryer Elite,Home Appliances,Eureka Forbes,35037.8,2.9,Bengaluru,No
+666,Butterfly Dishwasher Turbo,Home Appliances,Butterfly,22737.68,4.8,Delhi,Yes
+667,Allen Solly Women's Sneakers — Silver,Fashion,Allen Solly,8592.27,4.3,Lucknow,No
+668,Nike Casual Hoodie — Green,Fashion,Nike,7752.88,4.9,Kolkata,Yes
+669,Tata Green Tea 12g Pack,Grocery,Tata,730.43,3.1,Kochi,Yes
+670,Fortune Almond Milk 2ml,Grocery,Fortune,318.22,4.8,Jaipur,Yes
+671,Boat Soundbar Z,Electronics,Boat,149403.05,2.8,Lucknow,Yes
+672,Nothing USB-C Hub Plus,Electronics,Nothing,34787.72,4.3,Jaipur,Yes
+673,Britannia Honey 1g Jar,Grocery,Britannia,139.2,3.4,Coimbatore,No
+674,Morphy Richards Table Fan Plus,Home Appliances,Morphy Richards,30530.15,2.8,Kochi,Yes
+675,Zuari Side Table Set of 2 — Green,Furniture,Zuari,67903.22,4.7,Kolkata,No
+676,Nike Sports Bra — White,Fashion,Nike,10518.79,3.6,Pune,No
+677,Zara Aviator Sunglasses — Black,Fashion,Zara,300.17,4.5,Nagpur,Yes
+678,Peter England Track Pants — Red,Fashion,Peter England,404.63,4.8,Indore,No
+679,Levi's Linen Shorts — Grey,Fashion,Levi's,4019.12,3.1,Mumbai,No
+680,Saffola Biscuit Variety Pack 500g,Grocery,Saffola,1205.05,2.9,Kochi,No
+681,Havells Hand Blender Max,Home Appliances,Havells,23684.37,3.1,Indore,No
+682,FabIndia Sports Bra — Grey,Fashion,FabIndia,3713.04,3.0,Delhi,Yes
+683,Dabur Toor Dal 6kg,Grocery,Dabur,1384.64,3.6,Kochi,No
+684,Patanjali Basmati Rice 5kg,Grocery,Patanjali,182.11,3.8,Bengaluru,Yes
+685,Peter England Running Shoes — Green,Fashion,Peter England,5866.89,2.5,Delhi,Yes
+686,JBL Power Bank Neo,Electronics,JBL,63325.33,4.5,Jaipur,No
+687,Pigeon Mixer Grinder Neo,Home Appliances,Pigeon,5147.09,4.4,Bengaluru,Yes
+688,W Denim Jacket — Red,Fashion,W,6269.86,3.0,Nagpur,No
+689,Dyson Robot Vacuum Z,Home Appliances,Dyson,39534.79,3.5,Jaipur,Yes
+690,Xiaomi E-Reader X,Electronics,Xiaomi,115762.9,3.8,Hyderabad,No
+691,Butterfly Air Fryer Neo,Home Appliances,Butterfly,9395.74,4.3,Kochi,Yes
+692,Nike Aviator Sunglasses — White,Fashion,Nike,4876.42,2.6,Chandigarh,Yes
+693,Xiaomi Action Camera Neo,Electronics,Xiaomi,2751.62,4.5,Lucknow,Yes
+694,Havells Air Purifier Pro,Home Appliances,Havells,32293.37,4.2,Kochi,Yes
+695,H&M Polo T-Shirt — White,Fashion,H&M,6647.97,4.2,Pune,Yes
+696,LG Tablet X,Electronics,LG,80683.82,2.8,Jaipur,Yes
+697,Adidas Casual Hoodie — Grey,Fashion,Adidas,11624.81,4.3,Mumbai,No
+698,Van Heusen Running Shoes — Silver,Fashion,Van Heusen,11712.02,3.7,Jaipur,No
+699,Wipro Furniture L-Shaped Sofa — White,Furniture,Wipro Furniture,51868.75,3.9,Pune,No
+700,Puma Sports Bra — White,Fashion,Puma,1173.73,2.9,Chennai,No
+701,Pepperfry Side Table Set of 2 — Black,Furniture,Pepperfry,70279.78,3.8,Kochi,Yes
+702,Google Mechanical Keyboard Z,Electronics,Google,93218.5,3.3,Delhi,No
+703,Britannia Pasta 100g Pack,Grocery,Britannia,491.85,3.2,Kolkata,No
+704,Apple Soundbar Mini,Electronics,Apple,10467.64,4.6,Bengaluru,Yes
+705,Xiaomi Smart Watch Elite,Electronics,Xiaomi,29145.69,2.6,Chandigarh,No
+706,iRobot Dishwasher X,Home Appliances,iRobot,32793.31,2.6,Hyderabad,Yes
+707,Xiaomi Smart Display Air,Electronics,Xiaomi,12452.54,4.5,Mumbai,No
+708,Wipro Furniture Dressing Table — Grey,Furniture,Wipro Furniture,34477.04,4.3,Nagpur,No
+709,IKEA Queen Size Bed — Grey,Furniture,IKEA,28742.6,4.9,Ahmedabad,Yes
+710,Oppo DSLR Camera Prime,Electronics,Oppo,58106.0,3.0,Chandigarh,Yes
+711,Featherlite TV Unit Prime,Furniture,Featherlite,67928.1,3.5,Delhi,No
+712,Pigeon Juicer Max,Home Appliances,Pigeon,9840.07,3.0,Kolkata,No
+713,Britannia Muesli 750g,Grocery,Britannia,2801.95,4.8,Ahmedabad,No
+714,W Linen Shorts — Grey,Fashion,W,9517.52,4.0,Lucknow,Yes
+715,iRobot Hand Blender Neo,Home Appliances,iRobot,52920.53,3.6,Kolkata,Yes
+716,Sony VR Headset Pro,Electronics,Sony,77881.6,5.0,Chennai,Yes
+717,Allen Solly Printed Saree — Grey,Fashion,Allen Solly,4298.29,4.4,Kochi,No
+718,Sleepwell Modular Kitchen Cabinet — Red,Furniture,Sleepwell,83480.18,2.9,Mumbai,No
+719,Zara Running Shoes — Silver,Fashion,Zara,4960.95,4.0,Hyderabad,No
+720,H&M Formal Blazer — Blue,Fashion,H&M,7526.12,3.0,Delhi,No
+721,Bajaj Geyser Air,Home Appliances,Bajaj,49526.11,4.3,Nagpur,Yes
+722,Featherlite Coffee Table — Black,Furniture,Featherlite,66308.46,3.9,Delhi,Yes
+723,Biba Linen Shorts — Blue,Fashion,Biba,12113.13,2.8,Indore,Yes
+724,IKEA Bunk Bed — Black,Furniture,IKEA,28819.94,2.6,Ahmedabad,Yes
+725,Adidas Polo T-Shirt — White,Fashion,Adidas,940.6,4.3,Kolkata,No
+726,Zuari King Size Mattress — Black,Furniture,Zuari,21542.54,3.2,Kolkata,Yes
+727,Patanjali Refined Sunflower Oil 750L,Grocery,Patanjali,1728.75,2.6,Kolkata,No
+728,Boat Soundbar SE,Electronics,Boat,116185.86,2.8,Bengaluru,No
+729,Urban Ladder L-Shaped Sofa — Blue,Furniture,Urban Ladder,59396.86,3.0,Lucknow,Yes
+730,Aashirvaad Peanut Butter 500g,Grocery,Aashirvaad,993.59,4.8,Delhi,Yes
+731,Crompton Room Heater Neo,Home Appliances,Crompton,11123.54,3.4,Chandigarh,Yes
+732,Zara Casual Hoodie — Red,Fashion,Zara,10733.12,4.5,Lucknow,Yes
+733,Dyson Steam Iron Ultra,Home Appliances,Dyson,37945.47,2.9,Kochi,Yes
+734,Oppo Wireless Earbuds Ultra,Electronics,Oppo,142365.67,4.8,Nagpur,No
+735,LG Smart Watch Plus,Electronics,LG,67783.2,2.6,Hyderabad,Yes
+736,Britannia Olive Oil 200ml,Grocery,Britannia,1661.64,4.1,Bengaluru,Yes
+737,Eureka Forbes Sandwich Maker Pro,Home Appliances,Eureka Forbes,14644.73,2.7,Hyderabad,No
+738,JBL Smartphone Max,Electronics,JBL,58601.45,3.2,Nagpur,No
+739,Samsung Portable Monitor Air,Electronics,Samsung,132567.65,3.5,Kolkata,Yes
+740,Nike Silk Scarf — Red,Fashion,Nike,1416.86,3.0,Jaipur,Yes
+741,Xiaomi Soundbar Plus,Electronics,Xiaomi,50367.66,3.5,Bengaluru,Yes
+742,FabIndia Casual Hoodie — Silver,Fashion,FabIndia,8239.43,3.1,Ahmedabad,No
+743,Nothing Webcam SE,Electronics,Nothing,133614.11,4.5,Mumbai,No
+744,Fortune Instant Noodles Pack of 500,Grocery,Fortune,1982.15,2.7,Kolkata,Yes
+745,Havells Hair Dryer Lite,Home Appliances,Havells,23913.4,3.3,Lucknow,No
+746,iRobot Induction Cooktop Ultra,Home Appliances,iRobot,36163.02,4.0,Chandigarh,Yes
+747,Dabur Olive Oil 5ml,Grocery,Dabur,1309.71,4.8,Indore,Yes
+748,Nilkamal Bean Bag XXL — Black,Furniture,Nilkamal,51044.95,4.9,Delhi,Yes
+749,Zara Men's Slim Fit Shirt — Grey,Fashion,Zara,4346.33,4.9,Kolkata,No
+750,Pigeon Hand Blender Lite,Home Appliances,Pigeon,43026.65,2.8,Bengaluru,Yes
+751,Zuari Wardrobe Turbo-Door,Furniture,Zuari,51898.79,3.1,Hyderabad,Yes
+752,LG Bluetooth Speaker X,Electronics,LG,117083.02,2.8,Nagpur,No
+753,Zara Ethnic Lehenga Set — Blue,Fashion,Zara,6316.86,2.9,Hyderabad,Yes
+754,Dyson Hand Blender SE,Home Appliances,Dyson,12861.44,4.2,Hyderabad,Yes
+755,OnePlus E-Reader Air,Electronics,OnePlus,92749.37,4.2,Nagpur,No
+756,Saffola Almond Milk 1ml,Grocery,Saffola,1836.9,4.6,Kochi,No
+757,Eureka Forbes Hair Dryer Turbo,Home Appliances,Eureka Forbes,29858.84,4.1,Kochi,Yes
+758,Godrej Side Table Set of 2 — Blue,Furniture,Godrej,74775.89,2.6,Hyderabad,No
+759,Realme USB-C Hub Prime,Electronics,Realme,114890.4,4.9,Hyderabad,No
+760,Crompton Air Fryer Z,Home Appliances,Crompton,45656.06,3.7,Kolkata,No
+761,IKEA King Size Mattress — White,Furniture,IKEA,42793.95,4.1,Delhi,Yes
+762,Nestle Biscuit Variety Pack 5g,Grocery,Nestle,1200.05,3.3,Mumbai,Yes
+763,Eureka Forbes Ceiling Fan Elite,Home Appliances,Eureka Forbes,5686.74,3.3,Chandigarh,Yes
+764,Apple Smart Watch X,Electronics,Apple,67684.06,3.4,Ahmedabad,No
+765,Zuari TV Unit SE,Furniture,Zuari,50429.44,2.6,Bengaluru,No
+766,Featherlite Bookshelf Lite-Tier,Furniture,Featherlite,78455.03,2.9,Kochi,Yes
+767,Prestige Air Fryer X,Home Appliances,Prestige,42458.77,3.6,Chandigarh,Yes
+768,OnePlus Power Bank Pro,Electronics,OnePlus,93571.77,3.1,Jaipur,No
+769,iRobot Air Purifier Turbo,Home Appliances,iRobot,48641.5,3.1,Lucknow,No
+770,Crompton Coffee Maker Max,Home Appliances,Crompton,33384.94,2.5,Coimbatore,No
+771,Featherlite Modular Kitchen Cabinet — Grey,Furniture,Featherlite,74621.22,2.6,Bengaluru,Yes
+772,Levi's Running Shoes — Grey,Fashion,Levi's,710.89,3.9,Lucknow,No
+773,H&M Women's Kurta Set — Black,Fashion,H&M,5594.35,2.9,Chandigarh,No
+774,Featherlite Bar Stool Set — Red,Furniture,Featherlite,71282.07,2.9,Jaipur,No
+775,Apple Portable Monitor Neo,Electronics,Apple,55600.13,3.4,Delhi,No
+776,Godrej Coffee Table — Blue,Furniture,Godrej,13839.03,4.2,Chennai,No
+777,Durian King Size Mattress — White,Furniture,Durian,63232.0,4.0,Delhi,Yes
+778,Pigeon Dishwasher Z,Home Appliances,Pigeon,54255.29,3.2,Lucknow,No
+779,Adidas Formal Blazer — Red,Fashion,Adidas,4792.94,2.8,Lucknow,No
+780,Wipro Furniture L-Shaped Sofa — Blue,Furniture,Wipro Furniture,73101.27,4.7,Hyderabad,No
+781,Tata Toor Dal 1kg,Grocery,Tata,1412.92,4.5,Kochi,Yes
+782,Durian Dressing Table — Black,Furniture,Durian,31372.72,3.9,Chandigarh,Yes
+783,Nothing Power Bank X,Electronics,Nothing,42602.19,4.5,Chennai,No
+784,Sleepwell Bean Bag XXL — Grey,Furniture,Sleepwell,2538.55,4.2,Pune,No
+785,Zuari Ergonomic Office Chair — Grey,Furniture,Zuari,17454.36,3.3,Pune,No
+786,Dyson Induction Cooktop Elite,Home Appliances,Dyson,9220.94,3.7,Nagpur,No
+787,Crompton Mixer Grinder Air,Home Appliances,Crompton,29041.17,3.9,Chandigarh,No
+788,Sleepwell Ergonomic Office Chair — White,Furniture,Sleepwell,52809.99,3.3,Coimbatore,No
+789,OnePlus Webcam Air,Electronics,OnePlus,5159.39,5.0,Chandigarh,Yes
+790,Zuari Bunk Bed — White,Furniture,Zuari,54375.88,4.7,Indore,No
+791,Van Heusen Women's Kurta Set — Silver,Fashion,Van Heusen,5555.14,3.7,Hyderabad,No
+792,Prestige Ceiling Fan Prime,Home Appliances,Prestige,17184.65,2.8,Indore,Yes
+793,Aashirvaad Masala Combo Pack 100g,Grocery,Aashirvaad,108.91,3.7,Ahmedabad,Yes
+794,Patanjali Pasta 12g Pack,Grocery,Patanjali,2625.18,3.3,Pune,Yes
+795,Realme Tablet Ultra,Electronics,Realme,108822.31,3.6,Kochi,Yes
+796,Sony Wireless Earbuds Mini,Electronics,Sony,127293.54,4.7,Pune,No
+797,Apple Soundbar Z,Electronics,Apple,99017.15,3.3,Lucknow,No
+798,Patanjali Mixed Dry Fruits 10g,Grocery,Patanjali,884.39,3.8,Indore,No
+799,Sony Tablet Lite,Electronics,Sony,41407.71,2.5,Lucknow,Yes
+800,Britannia Corn Flakes 100g,Grocery,Britannia,978.99,2.9,Kochi,No
+801,Urban Ladder TV Unit Max,Furniture,Urban Ladder,29400.23,4.7,Ahmedabad,No
+802,OnePlus Smartphone Elite,Electronics,OnePlus,135541.21,2.6,Kolkata,Yes
+803,Boat USB-C Hub Lite,Electronics,Boat,105848.3,4.7,Chandigarh,No
+804,Pepperfry Coffee Table — Silver,Furniture,Pepperfry,73933.89,4.3,Chandigarh,Yes
+805,Eureka Forbes Induction Cooktop Max,Home Appliances,Eureka Forbes,44855.53,4.8,Jaipur,Yes
+806,Prestige Coffee Maker Elite,Home Appliances,Prestige,13356.83,3.1,Nagpur,No
+807,W Formal Trousers — Green,Fashion,W,11948.26,3.3,Nagpur,No
+808,Morphy Richards Air Purifier Max,Home Appliances,Morphy Richards,26562.12,3.4,Jaipur,Yes
+809,Biba Silk Scarf — Red,Fashion,Biba,1916.9,2.8,Nagpur,Yes
+810,Adidas Denim Jacket — Grey,Fashion,Adidas,4135.9,3.7,Lucknow,No
+811,Nestle Oats 100g Box,Grocery,Nestle,506.34,3.7,Delhi,No
+812,Haldiram's Protein Bar Box of 500,Grocery,Haldiram's,2359.71,3.6,Indore,No
+813,Wipro Furniture Shoe Rack — White,Furniture,Wipro Furniture,60308.88,2.7,Coimbatore,No
+814,Google VR Headset Elite,Electronics,Google,49143.03,2.7,Jaipur,Yes
+815,W Denim Jacket — Red,Fashion,W,1680.06,4.5,Indore,No
+816,Nike Women's Kurta Set — Black,Fashion,Nike,3062.67,2.8,Lucknow,Yes
+817,Parle Green Tea 750g Pack,Grocery,Parle,1609.64,3.5,Lucknow,No
+818,MTR Instant Noodles Pack of 200,Grocery,MTR,1725.3,4.8,Chennai,No
+819,H&M Formal Blazer — Black,Fashion,H&M,8064.93,3.8,Nagpur,Yes
+820,Levi's Casual Hoodie — Red,Fashion,Levi's,12591.32,2.5,Ahmedabad,No
+821,Sony Smartphone Ultra,Electronics,Sony,65040.47,4.0,Chandigarh,No
+822,Crompton Exhaust Fan SE,Home Appliances,Crompton,30344.44,4.2,Jaipur,Yes
+823,Britannia Almond Milk 250ml,Grocery,Britannia,2524.65,2.9,Nagpur,Yes
+824,Tata Refined Sunflower Oil 6L,Grocery,Tata,81.56,4.3,Jaipur,No
+825,Aashirvaad Green Tea 6g Pack,Grocery,Aashirvaad,2423.81,4.7,Coimbatore,No
+826,Nilkamal Side Table Set of 2 — Red,Furniture,Nilkamal,39321.97,4.6,Kolkata,No
+827,Fortune Ghee 400g Jar,Grocery,Fortune,57.02,3.7,Kochi,Yes
+828,Wakefit Dressing Table — Red,Furniture,Wakefit,52718.01,2.6,Mumbai,No
+829,H&M Formal Blazer — Blue,Fashion,H&M,12513.07,2.7,Kochi,No
+830,iRobot Water Purifier Prime,Home Appliances,iRobot,49032.42,2.7,Jaipur,Yes
+831,Zuari Coffee Table — Red,Furniture,Zuari,6643.14,3.4,Indore,Yes
+832,Morphy Richards Sandwich Maker Elite,Home Appliances,Morphy Richards,31907.92,3.3,Pune,No
+833,Zara Women's Kurta Set — Green,Fashion,Zara,12019.38,4.4,Kochi,No
+834,Nothing Smart Display Turbo,Electronics,Nothing,25776.35,2.6,Chennai,Yes
+835,Nike Denim Jacket — White,Fashion,Nike,6720.07,4.6,Chennai,No
+836,Nestle Peanut Butter 200g,Grocery,Nestle,2577.69,2.5,Delhi,Yes
+837,Wipro Furniture Bookshelf Mini-Tier,Furniture,Wipro Furniture,41304.48,4.5,Chennai,Yes
+838,Bajaj Sandwich Maker Air,Home Appliances,Bajaj,2592.51,5.0,Bengaluru,Yes
+839,Crompton Exhaust Fan Ultra,Home Appliances,Crompton,36607.17,4.3,Bengaluru,Yes
+840,Wipro Furniture Recliner Chair — Black,Furniture,Wipro Furniture,58517.98,4.4,Delhi,Yes
+841,Amul Almond Milk 750ml,Grocery,Amul,928.25,4.4,Indore,Yes
+842,Butterfly Exhaust Fan Elite,Home Appliances,Butterfly,15033.28,3.8,Kolkata,Yes
+843,Nike Ethnic Lehenga Set — Green,Fashion,Nike,4308.25,3.8,Mumbai,Yes
+844,Featherlite Recliner Chair — Grey,Furniture,Featherlite,39996.16,4.8,Nagpur,No
+845,Peter England Leather Belt — Grey,Fashion,Peter England,1547.12,4.1,Kolkata,No
+846,Haldiram's Protein Bar Box of 10,Grocery,Haldiram's,1576.14,4.2,Bengaluru,No
+847,IKEA Ergonomic Office Chair — Grey,Furniture,IKEA,7978.77,3.5,Ahmedabad,Yes
+848,Kent Steam Iron X,Home Appliances,Kent,16153.7,3.0,Mumbai,Yes
+849,Google Power Bank Turbo,Electronics,Google,95892.39,4.3,Delhi,Yes
+850,Nilkamal Bunk Bed — Green,Furniture,Nilkamal,69218.48,4.1,Indore,Yes
+851,Oppo 4K LED TV Plus,Electronics,Oppo,44537.01,4.2,Delhi,No
+852,W Women's Sneakers — Silver,Fashion,W,2355.97,2.7,Indore,Yes
+853,Crompton Toaster Oven Pro,Home Appliances,Crompton,14795.53,4.5,Bengaluru,No
+854,JBL Power Bank Turbo,Electronics,JBL,59197.85,4.1,Delhi,Yes
+855,Durian Dining Table Set — Red,Furniture,Durian,58612.76,4.8,Kochi,No
+856,Samsung Bluetooth Speaker Max,Electronics,Samsung,85915.01,3.1,Jaipur,Yes
+857,Bajaj Air Purifier Pro,Home Appliances,Bajaj,36820.64,3.2,Kochi,No
+858,Eureka Forbes Air Purifier Prime,Home Appliances,Eureka Forbes,39151.23,4.4,Jaipur,No
+859,Pigeon Water Purifier Prime,Home Appliances,Pigeon,13039.9,3.5,Kochi,No
+860,Google Wireless Charger Neo,Electronics,Google,50348.24,3.3,Mumbai,Yes
+861,Adidas Women's Sneakers — Black,Fashion,Adidas,10982.01,4.4,Chennai,Yes
+862,Britannia Whole Wheat Atta 500kg,Grocery,Britannia,1993.42,3.2,Kolkata,Yes
+863,Nike Denim Jacket — Green,Fashion,Nike,5861.39,3.0,Mumbai,Yes
+864,Oppo Dash Cam Ultra,Electronics,Oppo,73639.27,2.7,Ahmedabad,No
+865,iRobot Coffee Maker Pro,Home Appliances,iRobot,2806.71,2.6,Indore,Yes
+866,Philips Ceiling Fan Z,Home Appliances,Philips,36237.67,3.8,Chandigarh,Yes
+867,Urban Ladder Queen Size Bed — Black,Furniture,Urban Ladder,66719.46,3.7,Mumbai,No
+868,IKEA Shoe Rack — Green,Furniture,IKEA,59092.2,2.5,Chandigarh,Yes
+869,H&M Woolen Sweater — Red,Fashion,H&M,2466.76,4.0,Nagpur,Yes
+870,JBL VR Headset Z,Electronics,JBL,92535.46,2.7,Hyderabad,No
+871,Van Heusen Ethnic Lehenga Set — Silver,Fashion,Van Heusen,1833.19,4.2,Ahmedabad,Yes
+872,Allen Solly Women's Kurta Set — Red,Fashion,Allen Solly,2501.79,2.7,Chennai,Yes
+873,Bajaj Room Heater Prime,Home Appliances,Bajaj,9742.33,3.1,Lucknow,Yes
+874,Aashirvaad Muesli 500g,Grocery,Aashirvaad,2339.99,2.5,Jaipur,Yes
+875,Samsung 4K LED TV Max,Electronics,Samsung,106156.82,4.0,Chennai,No
+876,Pigeon Induction Cooktop Ultra,Home Appliances,Pigeon,8554.36,3.2,Jaipur,No
+877,Fortune Muesli 12g,Grocery,Fortune,146.51,3.0,Jaipur,Yes
+878,Biba Linen Shorts — Black,Fashion,Biba,7381.92,3.0,Ahmedabad,Yes
+879,Pepperfry Modular Kitchen Cabinet — Red,Furniture,Pepperfry,21295.3,4.4,Chandigarh,Yes
+880,Levi's Printed Saree — Black,Fashion,Levi's,10415.98,4.2,Coimbatore,No
+881,Bajaj Electric Kettle Mini,Home Appliances,Bajaj,50807.88,2.6,Pune,No
+882,Saffola Peanut Butter 250g,Grocery,Saffola,1863.25,4.7,Jaipur,Yes
+883,Oppo Wireless Earbuds Prime,Electronics,Oppo,26794.2,4.5,Jaipur,Yes
+884,Xiaomi E-Reader Turbo,Electronics,Xiaomi,87173.39,3.5,Kochi,No
+885,Aashirvaad Instant Noodles Pack of 10,Grocery,Aashirvaad,325.66,4.3,Nagpur,Yes
+886,Havells Water Purifier Elite,Home Appliances,Havells,32511.0,2.6,Kolkata,Yes
+887,Nestle Masala Combo Pack 5g,Grocery,Nestle,1183.05,2.8,Kochi,Yes
+888,Peter England Printed Saree — Silver,Fashion,Peter England,1914.59,4.2,Mumbai,No
+889,Aashirvaad Masala Combo Pack 750g,Grocery,Aashirvaad,1274.62,4.4,Hyderabad,No
+890,Nilkamal Bar Stool Set — White,Furniture,Nilkamal,52873.69,3.9,Hyderabad,Yes
+891,iRobot Geyser Air,Home Appliances,iRobot,54764.01,4.0,Nagpur,No
+892,Levi's Linen Shorts — Green,Fashion,Levi's,11381.0,3.1,Kolkata,Yes
+893,Nilkamal Garden Swing — Black,Furniture,Nilkamal,38762.92,2.6,Jaipur,Yes
+894,iRobot Exhaust Fan Elite,Home Appliances,iRobot,44685.64,4.2,Delhi,No
+895,Havells Water Purifier Prime,Home Appliances,Havells,41615.87,4.2,Kolkata,Yes
+896,Patanjali Dark Chocolate 10g Bar,Grocery,Patanjali,1954.61,2.7,Jaipur,No
+897,Haldiram's Masala Combo Pack 400g,Grocery,Haldiram's,2249.96,2.6,Jaipur,No
+898,Haldiram's Almond Milk 5ml,Grocery,Haldiram's,2376.14,3.4,Jaipur,Yes
+899,Boat Wireless Mouse Prime,Electronics,Boat,5389.77,3.6,Chennai,Yes
+900,Google Wireless Mouse X,Electronics,Google,139869.37,3.8,Coimbatore,No
+901,Apple USB-C Hub Neo,Electronics,Apple,70069.25,2.6,Pune,Yes
+902,Wipro Furniture Queen Size Bed — Red,Furniture,Wipro Furniture,64420.67,3.0,Pune,Yes
+903,Godrej L-Shaped Sofa — Green,Furniture,Godrej,84644.02,4.0,Kochi,Yes
+904,Patanjali Corn Flakes 200g,Grocery,Patanjali,1527.57,3.6,Mumbai,Yes
+905,Biba Woolen Sweater — Blue,Fashion,Biba,6667.42,4.6,Jaipur,No
+906,Eureka Forbes Room Heater Z,Home Appliances,Eureka Forbes,37292.21,4.2,Coimbatore,Yes
+907,Amul Refined Sunflower Oil 2L,Grocery,Amul,1192.98,2.9,Delhi,Yes
+908,Dabur Toor Dal 12kg,Grocery,Dabur,473.54,2.9,Hyderabad,Yes
+909,W Sports Bra — White,Fashion,W,6317.59,3.6,Kochi,Yes
+910,Allen Solly Denim Jacket — Black,Fashion,Allen Solly,11370.78,3.1,Ahmedabad,No
+911,Eureka Forbes Toaster Oven Mini,Home Appliances,Eureka Forbes,35814.98,3.3,Lucknow,No
+912,Prestige Hair Dryer Lite,Home Appliances,Prestige,49485.88,3.3,Indore,No
+913,Amul Corn Flakes 200g,Grocery,Amul,2316.54,2.6,Pune,No
+914,Bajaj Dishwasher Lite,Home Appliances,Bajaj,39379.22,3.2,Bengaluru,Yes
+915,MTR Toor Dal 1kg,Grocery,MTR,2980.54,3.9,Jaipur,No
+916,Zara Printed Saree — Red,Fashion,Zara,9279.61,4.2,Pune,Yes
+917,Nike Sports Bra — White,Fashion,Nike,7076.27,2.8,Mumbai,No
+918,Bajaj Coffee Maker Neo,Home Appliances,Bajaj,9257.09,4.9,Ahmedabad,No
+919,Nike Aviator Sunglasses — Grey,Fashion,Nike,12753.76,3.9,Bengaluru,No
+920,Van Heusen Cotton Chinos — Green,Fashion,Van Heusen,6382.06,2.6,Chandigarh,Yes
+921,Levi's Ethnic Lehenga Set — Red,Fashion,Levi's,10978.14,3.6,Delhi,No
+922,Google Power Bank Turbo,Electronics,Google,79200.86,4.5,Indore,No
+923,Tata Refined Sunflower Oil 100L,Grocery,Tata,2552.77,4.2,Delhi,No
+924,Amul Instant Noodles Pack of 400,Grocery,Amul,1828.45,4.9,Coimbatore,No
+925,Bajaj Juicer Neo,Home Appliances,Bajaj,21726.3,2.5,Pune,No
+926,Nike Sports Bra — Black,Fashion,Nike,3038.33,4.7,Kochi,No
+927,Prestige Electric Kettle Z,Home Appliances,Prestige,40256.64,4.7,Kochi,No
+928,Nestle Muesli 2g,Grocery,Nestle,460.75,3.3,Nagpur,No
+929,Google USB-C Hub Max,Electronics,Google,1488.52,4.1,Chennai,No
+930,Britannia Masala Combo Pack 12g,Grocery,Britannia,1718.3,4.8,Hyderabad,Yes
+931,Prestige Table Fan Elite,Home Appliances,Prestige,3088.02,4.6,Nagpur,No
+932,iRobot Coffee Maker Ultra,Home Appliances,iRobot,2253.73,2.5,Chennai,No
+933,Philips Air Fryer SE,Home Appliances,Philips,10520.98,4.8,Chandigarh,Yes
+934,Apple Webcam Elite,Electronics,Apple,149151.78,2.7,Kochi,No
+935,HomeTown Garden Swing — Blue,Furniture,HomeTown,78413.44,4.1,Jaipur,Yes
+936,Adidas Formal Blazer — Black,Fashion,Adidas,11034.06,2.9,Mumbai,Yes
+937,Nike Running Shoes — Silver,Fashion,Nike,2373.02,3.2,Kolkata,No
+938,Sony Portable Monitor Prime,Electronics,Sony,96021.51,2.7,Hyderabad,Yes
+939,Google 4K LED TV Prime,Electronics,Google,48728.73,3.3,Nagpur,No
+940,FabIndia Casual Hoodie — Black,Fashion,FabIndia,7086.14,3.4,Bengaluru,Yes
+941,Britannia Dark Chocolate 250g Bar,Grocery,Britannia,2343.39,3.5,Coimbatore,Yes
+942,Xiaomi Tablet Prime,Electronics,Xiaomi,33555.47,3.0,Coimbatore,Yes
+943,Morphy Richards Water Purifier Max,Home Appliances,Morphy Richards,45180.39,4.8,Jaipur,No
+944,Van Heusen Casual Hoodie — White,Fashion,Van Heusen,10675.39,4.7,Lucknow,No
+945,Haldiram's Dark Chocolate 1g Bar,Grocery,Haldiram's,2241.58,2.8,Bengaluru,Yes
+946,Dabur Green Tea 10g Pack,Grocery,Dabur,420.97,2.7,Kochi,Yes
+947,Samsung Smart Display Z,Electronics,Samsung,64970.5,3.0,Mumbai,Yes
+948,Philips Hand Blender Pro,Home Appliances,Philips,4389.61,4.2,Indore,Yes
+949,Google Power Bank Turbo,Electronics,Google,135224.64,3.0,Pune,Yes
+950,OnePlus Webcam Turbo,Electronics,OnePlus,52500.56,2.9,Ahmedabad,Yes
+951,Zuari Queen Size Bed — Black,Furniture,Zuari,74122.61,4.4,Ahmedabad,Yes
+952,Dabur Honey 100g Jar,Grocery,Dabur,47.83,4.3,Coimbatore,Yes
+953,Wipro Furniture L-Shaped Sofa — Silver,Furniture,Wipro Furniture,63434.7,3.0,Chandigarh,Yes
+954,Patanjali Almond Milk 500ml,Grocery,Patanjali,670.11,3.1,Delhi,No
+955,JBL Smart Watch Prime,Electronics,JBL,20817.9,4.4,Kochi,No
+956,Wipro Furniture 3-Seater Sofa — Black,Furniture,Wipro Furniture,30873.16,2.8,Chennai,No
+957,Wipro Furniture Coffee Table — Green,Furniture,Wipro Furniture,87902.76,3.6,Ahmedabad,No
+958,W Printed Saree — Grey,Fashion,W,1183.04,4.6,Jaipur,No
+959,Tata Pasta 6g Pack,Grocery,Tata,346.73,3.6,Chandigarh,Yes
+960,OnePlus USB-C Hub SE,Electronics,OnePlus,104407.05,4.9,Kochi,Yes
+961,LG Power Bank Neo,Electronics,LG,30438.39,4.6,Kolkata,Yes
+962,Saffola Pasta 200g Pack,Grocery,Saffola,2301.92,4.4,Lucknow,No
+963,Kent Geyser Mini,Home Appliances,Kent,33490.57,3.5,Jaipur,No
+964,Amul Toor Dal 2kg,Grocery,Amul,778.04,3.7,Chandigarh,Yes
+965,Apple Wireless Earbuds Air,Electronics,Apple,10699.19,4.2,Bengaluru,No
+966,Featherlite Bean Bag XXL — White,Furniture,Featherlite,28641.23,4.1,Indore,Yes
+967,HomeTown Side Table Set of 2 — White,Furniture,HomeTown,27832.54,3.7,Ahmedabad,No
+968,Pepperfry Modular Kitchen Cabinet — Red,Furniture,Pepperfry,3553.99,4.4,Kolkata,Yes
+969,Morphy Richards Toaster Oven Air,Home Appliances,Morphy Richards,21196.44,3.6,Mumbai,Yes
+970,Featherlite Coffee Table — Green,Furniture,Featherlite,16443.69,3.6,Chennai,No
+971,Philips Hair Dryer Mini,Home Appliances,Philips,27387.01,3.9,Ahmedabad,No
+972,iRobot Electric Kettle Prime,Home Appliances,iRobot,3819.95,3.2,Lucknow,No
+973,Featherlite Recliner Chair — Grey,Furniture,Featherlite,88043.9,3.3,Mumbai,Yes
+974,Patanjali Corn Flakes 12g,Grocery,Patanjali,1765.88,4.4,Chandigarh,No
+975,Philips Juicer Neo,Home Appliances,Philips,54562.45,3.5,Mumbai,Yes
+976,MTR Dark Chocolate 400g Bar,Grocery,MTR,286.77,4.2,Nagpur,No
+977,LG 4K LED TV Pro,Electronics,LG,80992.31,2.6,Chandigarh,No
+978,Sleepwell Dressing Table — Silver,Furniture,Sleepwell,3794.4,3.7,Mumbai,No
+979,Eureka Forbes Exhaust Fan Neo,Home Appliances,Eureka Forbes,31830.59,4.5,Delhi,Yes
+980,Nike Crossbody Bag — Grey,Fashion,Nike,10013.28,3.3,Lucknow,No
+981,W Printed Saree — Blue,Fashion,W,8369.14,4.9,Delhi,Yes
+982,Peter England Women's Kurta Set — Silver,Fashion,Peter England,12951.09,3.5,Hyderabad,Yes
+983,Godrej Garden Swing — Silver,Furniture,Godrej,26055.11,3.9,Ahmedabad,No
+984,Havells Room Heater Z,Home Appliances,Havells,4954.06,4.6,Ahmedabad,No
+985,Butterfly Table Fan Neo,Home Appliances,Butterfly,11643.17,3.5,Lucknow,No
+986,Nilkamal Ergonomic Office Chair — Green,Furniture,Nilkamal,63892.18,4.7,Lucknow,No
+987,Parle Masala Combo Pack 200g,Grocery,Parle,2812.75,3.8,Lucknow,No
+988,Wipro Furniture 3-Seater Sofa — Red,Furniture,Wipro Furniture,19656.03,3.7,Hyderabad,Yes
+989,W Linen Shorts — Silver,Fashion,W,11223.36,4.8,Chandigarh,Yes
+990,Prestige Air Fryer Mini,Home Appliances,Prestige,9502.67,4.2,Hyderabad,No
+991,Aashirvaad Green Tea 10g Pack,Grocery,Aashirvaad,117.12,4.5,Chennai,No
+992,iRobot Juicer SE,Home Appliances,iRobot,35862.18,2.6,Bengaluru,No
+993,Tata Peanut Butter 200g,Grocery,Tata,1987.3,2.9,Nagpur,Yes
+994,Dyson Mixer Grinder Air,Home Appliances,Dyson,49389.6,3.3,Chennai,Yes
+995,Kent Water Purifier SE,Home Appliances,Kent,51918.39,4.3,Bengaluru,Yes
+996,Google Soundbar Max,Electronics,Google,78531.66,4.6,Indore,No
+997,Philips Steam Iron Turbo,Home Appliances,Philips,7426.4,4.5,Pune,No
+998,Saffola Mixed Dry Fruits 5g,Grocery,Saffola,351.6,3.0,Chennai,No
+999,Prestige Hair Dryer Pro,Home Appliances,Prestige,27376.44,3.4,Delhi,No
+1000,Durian L-Shaped Sofa — Green,Furniture,Durian,23677.51,3.2,Indore,Yes
+1001,Samsung Washing Machine 8kg,Home Appliances,Samsung,38999.0,4.5,Coimbatore,No
+1002,Samsung Washing Machine 7.5kg,Home Appliances,Samsung,34999.0,4.5,Chennai,Yes
+1003,LG Washing Machine 8kg,Home Appliances,LG,36499.0,4.6,Bengaluru,Yes
+1004,IFB Front Load 8kg,Home Appliances,IFB,37999.0,4.7,Chennai,Yes
+1001,Samsung Washing Machine 8kg,Home Appliances,Samsung,38999.0,4.5,Bengaluru,No
+1001,Samsung Washing Machine 8kg,Home Appliances,Samsung,38999.0,4.5,Chennai,No
